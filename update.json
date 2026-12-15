@@ -1,8 +1,8 @@
 {
- "versionCode": 64,
- "versionName": "0.42.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.42.1.apk",
- "sha256": "b010fa722e5bcb6130460dfa9b6ee13448c86ef2406a9c4368c6aed8703f3900",
- "notes": "Rückblick und Intro überspringen in den Einstellungen ein-/ausschaltbar.",
- "sig": "MEUCIDV+BunhUem4+z4NpjHwZSQLM4cWmkxfC+qOwP4EmUmSAiEAkPFdi4Zllq37mZ1VWnojQnVbU1pEfG8jdvWPMD8DuiU="
+ "versionCode": 65,
+ "versionName": "0.43.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.43.0.apk",
+ "sha256": "0f6a2e6c980335a1a07b35f6a23859dff7b401670b94c74f18c49c644ed74663",
+ "notes": "Pufferwächter: Hinweis bei knappem Puffer oder langsamer Verbindung.",
+ "sig": "MEYCIQDJUu306yQTC5aVrIVtKPTkM5FG81INoBsbqBHJln1OZAIhAL975DYVlY3v6lfenNt6lVnL0ZwRhaaIhuZS3Bk7D9P7"
 }
