@@ -1,8 +1,8 @@
 {
- "versionCode": 62,
- "versionName": "0.41.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.41.1.apk",
- "sha256": "6fb362f3ad56513ae300a2fa5accaca6adcbce32a208453bc377751299e5f905",
- "notes": "Neue Folgen auf der Startseite nur noch von Favoriten-Serien.",
- "sig": "MEQCID8L5+kVFaZIgxKWIxC7nX7yzVYVoMHZXjQwNwhg/2KOAiBp/uTt3PbN6SIZf3DMqYWEnGt0I+61GWvssqldvuXVjw=="
+ "versionCode": 63,
+ "versionName": "0.42.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.42.0.apk",
+ "sha256": "f11c5e994be97c0ae3985cedbafae901b645c9c0b764b51f52a4cd3ed089a6da",
+ "notes": "Hero-Banner bei Filmen und Serien mit Qualität, Bewertung, FSK, Ton und Line.",
+ "sig": "MEUCIQDHC5U2IGjdUecPflmxwYg70Kdzj3EW8xzmLtyD33UbSAIgI9FQa8q/XM5kcFJ5cJ8FDMLRRf8/GNyYdN6fk2QZgJM="
 }
