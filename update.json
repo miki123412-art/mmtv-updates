@@ -1,8 +1,8 @@
 {
- "versionCode": 63,
- "versionName": "0.42.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.42.0.apk",
- "sha256": "f11c5e994be97c0ae3985cedbafae901b645c9c0b764b51f52a4cd3ed089a6da",
- "notes": "Hero-Banner bei Filmen und Serien mit Qualität, Bewertung, FSK, Ton und Line.",
- "sig": "MEUCIQDHC5U2IGjdUecPflmxwYg70Kdzj3EW8xzmLtyD33UbSAIgI9FQa8q/XM5kcFJ5cJ8FDMLRRf8/GNyYdN6fk2QZgJM="
+ "versionCode": 64,
+ "versionName": "0.42.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.42.1.apk",
+ "sha256": "b010fa722e5bcb6130460dfa9b6ee13448c86ef2406a9c4368c6aed8703f3900",
+ "notes": "Rückblick und Intro überspringen in den Einstellungen ein-/ausschaltbar.",
+ "sig": "MEUCIDV+BunhUem4+z4NpjHwZSQLM4cWmkxfC+qOwP4EmUmSAiEAkPFdi4Zllq37mZ1VWnojQnVbU1pEfG8jdvWPMD8DuiU="
 }
