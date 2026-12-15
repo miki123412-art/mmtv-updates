@@ -1,8 +1,8 @@
 {
- "versionCode": 57,
- "versionName": "0.38.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.38.1.apk",
- "sha256": "e42c95da6fe598d4f6709d7d20f49435196c71d20b5d3a644661c75ee6135ec9",
- "notes": "Keine fest eingebaute Server-Adresse mehr",
- "sig": "MEQCIGV7U95yD4na9RWk/4XE+3R/J58uLSDun0HYLVbGPa41AiAzSIcMmqutqBMZ1LRwCIOS+y0PshkE6aydIuKXJ7gkiA=="
+ "versionCode": 58,
+ "versionName": "0.38.2",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.38.2.apk",
+ "sha256": "118ce6ca8ee4cfe8f2d53bcc046df0e533a91e70c6baa9ccbeed5cfc779fd0e4",
+ "notes": "Zurück beendet die App nicht mehr sofort. Suche zeigt die Line jedes Treffers.",
+ "sig": "MEUCIHDk0GnvCMREfcXBT3NWPjZlo0f4raPRmXICSiLhsr0mAiEA/fBrWWUJULFsvjQ3fCjcEpHMTe2zpE8ddMqCK4CsP1A="
 }
