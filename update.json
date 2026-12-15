@@ -1,8 +1,8 @@
 {
- "versionCode": 68,
- "versionName": "0.45.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.45.1.apk",
- "sha256": "359ef7986be0087013ec747f666b9c6b3e3a621bb1d4d29d93b534938b664beb",
- "notes": "Mehr Abstand zwischen Poster und Titel, Kategorienliste enger.",
- "sig": "MEQCIHXaNlATP2jNwrtT0kmtxPRXW21DPRL6zsbGDF0VhFGrAiBJP2QrMGTarIC5f8jZ9FiuRigdhB01mZdiJztOfrdSug=="
+ "versionCode": 69,
+ "versionName": "0.46.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.46.0.apk",
+ "sha256": "c98a28520986572e0ce8297bf2dc78b718a08d31151006ff92fbd9a1435c661b",
+ "notes": "Fußball und Eishockey auf der Startseite: Bundesliga, 2. Liga, 3. Liga, DEL mit Teamauswahl.",
+ "sig": "MEYCIQCzWW55SDRcp1WCoo19w4RlW0EoeZW5qnqDW9buACyE9wIhAIGB2AeIEvJvnIgXnEmqAgiIZhdyqgjv9s2YMh/0G69F"
 }
