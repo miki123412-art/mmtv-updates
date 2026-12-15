@@ -1,8 +1,8 @@
 {
- "versionCode": 58,
- "versionName": "0.38.2",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.38.2.apk",
- "sha256": "118ce6ca8ee4cfe8f2d53bcc046df0e533a91e70c6baa9ccbeed5cfc779fd0e4",
- "notes": "Zurück beendet die App nicht mehr sofort. Suche zeigt die Line jedes Treffers.",
- "sig": "MEUCIHDk0GnvCMREfcXBT3NWPjZlo0f4raPRmXICSiLhsr0mAiEA/fBrWWUJULFsvjQ3fCjcEpHMTe2zpE8ddMqCK4CsP1A="
+ "versionCode": 59,
+ "versionName": "0.39.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.39.0.apk",
+ "sha256": "75d19b38f2664a23aec1749e683966b3f3e8668eb4e15017b2132cef4494a445",
+ "notes": "Suche stürzt nicht mehr ab, schnellerer Start, Version und Ablaufdatum auf der Startseite.",
+ "sig": "MEUCIQCS8lhpqENb0eZ/j7ljJqQ1wxJhHzK76VPDtUbkbVXCvwIgWJ0gZ2FjFAN0XViz60Gziv0jQzgQW79taC5Js2vBL/s="
 }
