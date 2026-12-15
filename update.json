@@ -1,8 +1,8 @@
 {
- "versionCode": 69,
- "versionName": "0.46.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.46.0.apk",
- "sha256": "c98a28520986572e0ce8297bf2dc78b718a08d31151006ff92fbd9a1435c661b",
- "notes": "Fußball und Eishockey auf der Startseite: Bundesliga, 2. Liga, 3. Liga, DEL mit Teamauswahl.",
- "sig": "MEYCIQCzWW55SDRcp1WCoo19w4RlW0EoeZW5qnqDW9buACyE9wIhAIGB2AeIEvJvnIgXnEmqAgiIZhdyqgjv9s2YMh/0G69F"
+ "versionCode": 70,
+ "versionName": "0.46.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.46.1.apk",
+ "sha256": "5dfa2c7886db842212353c78d0cc0e8fa7a0e98ebd4ef6576754ebe4b0feb805",
+ "notes": "Senderauswahl bei Spielen mit Live-Vorschau des markierten Kanals.",
+ "sig": "MEUCICkBftom4IBx1ifl3796V7QHXeVunyGH7l/PRg5cFYZBAiEAsLp4uKaZHL4ixZXFJZbv5Rv8Q4kaKOXj4qgYwnM2uIw="
 }
