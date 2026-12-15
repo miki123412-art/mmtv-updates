@@ -1,8 +1,8 @@
 {
- "versionCode": 65,
- "versionName": "0.43.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.43.0.apk",
- "sha256": "0f6a2e6c980335a1a07b35f6a23859dff7b401670b94c74f18c49c644ed74663",
- "notes": "Pufferwächter: Hinweis bei knappem Puffer oder langsamer Verbindung.",
- "sig": "MEYCIQDJUu306yQTC5aVrIVtKPTkM5FG81INoBsbqBHJln1OZAIhAL975DYVlY3v6lfenNt6lVnL0ZwRhaaIhuZS3Bk7D9P7"
+ "versionCode": 66,
+ "versionName": "0.44.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.44.0.apk",
+ "sha256": "2cef71f880ede15fe3090c2f1e8fabe770a5397f7a47f8fee31499c43d54713c",
+ "notes": "Neues Design Graphit, Startseite neu (Kacheln oben, Uhr und Wetter nebeneinander), Favoriten auf der Startseite entfernen, schmalere Seitenleiste, Deutsche Sender zuerst.",
+ "sig": "MEYCIQDvTZv0EIY+ro4qExgAeZorqDMrlmz6ceYn4YPetwEoggIhAMDRytYGnCf53ffaWLYTDZr8p4IfJe3CITVSPQQ2ZKZP"
 }
