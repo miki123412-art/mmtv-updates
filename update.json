@@ -1,8 +1,8 @@
 {
- "versionCode": 71,
- "versionName": "0.46.2",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.46.2.apk",
- "sha256": "3ec51108a7d34a9714c58ed05ce57cfaa6a21c7faf4d5ea434a818024da12371",
- "notes": "Senderauswahl: breiteres Fenster mit Vorschau, markierter Kanal gut lesbar.",
- "sig": "MEYCIQC9PHDMBMdXqJhX9poE0ZLaXhyoJmiBN1XehMm86EZfMgIhAMlBAPhf2in+aZELZznW3zhorjPOiwSCrzpjs2g8Lj8K"
+ "versionCode": 72,
+ "versionName": "0.46.3",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.46.3.apk",
+ "sha256": "3d20ae2805d70472ba78e5c1f4d7bc51e2be1156bde43798b5ebc81723dd0c23",
+ "notes": "Senderauswahl am Handy: erst Vorschau, dann Ansehen.",
+ "sig": "MEQCIGuBamWwHRetgggGRBETWv2f76XevHwMuIeA2S0XNcp9AiAnqLFlvUUZR4F7vNAUUl5GMF2sACZ7a7Dzeh6zNkemUQ=="
 }
