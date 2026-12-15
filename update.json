@@ -1,8 +1,8 @@
 {
- "versionCode": 61,
- "versionName": "0.41.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.41.0.apk",
- "sha256": "5288718d0a51c5b8c6c559e095227bcea151ce3da5c4e55fafa9d6358e2fbc89",
- "notes": "Neue Einstellungen: Wiedergabe & Performance (4K, HDR, AFR, Puffer, Freeze-Erkennung).",
- "sig": "MEUCIQC8jdDkraxI+Ym9P+ZN6gGlbgiWINV/knAwXwYoYc88+AIgAg2UmU5JGqb0BAGQkmlHrRllguaBFClolCAQQaTRkvA="
+ "versionCode": 62,
+ "versionName": "0.41.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.41.1.apk",
+ "sha256": "6fb362f3ad56513ae300a2fa5accaca6adcbce32a208453bc377751299e5f905",
+ "notes": "Neue Folgen auf der Startseite nur noch von Favoriten-Serien.",
+ "sig": "MEQCID8L5+kVFaZIgxKWIxC7nX7yzVYVoMHZXjQwNwhg/2KOAiBp/uTt3PbN6SIZf3DMqYWEnGt0I+61GWvssqldvuXVjw=="
 }
