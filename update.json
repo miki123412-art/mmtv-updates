@@ -1,8 +1,8 @@
 {
- "versionCode": 67,
- "versionName": "0.45.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.45.0.apk",
- "sha256": "4dd7d21fe9af0b8c343125bbe790f51236a6539dff9084d804fdef26c17abcd1",
- "notes": "Film- und Serien-Infos ohne Anmeldung (Wikipedia, Cinemeta, TVmaze). Filme und Serien nach Genre anzeigen.",
- "sig": "MEYCIQDKDoSlVkwv/l07LWYcfE2LvJngMUJk13ASUgiPMtwC9gIhAMGqz1n7Ug+xtb30ESEbYmOmTQZlE9cWoC/9n1LiStx8"
+ "versionCode": 68,
+ "versionName": "0.45.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.45.1.apk",
+ "sha256": "359ef7986be0087013ec747f666b9c6b3e3a621bb1d4d29d93b534938b664beb",
+ "notes": "Mehr Abstand zwischen Poster und Titel, Kategorienliste enger.",
+ "sig": "MEQCIHXaNlATP2jNwrtT0kmtxPRXW21DPRL6zsbGDF0VhFGrAiBJP2QrMGTarIC5f8jZ9FiuRigdhB01mZdiJztOfrdSug=="
 }
