@@ -1,8 +1,8 @@
 {
- "versionCode": 85,
- "versionName": "0.55.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.55.0.apk",
- "sha256": "11459bc7d9eb4f82c419c955a3e675f00d14026641f30b07d3553dcee479211b",
- "notes": "Ersatzzugänge mit eigenem grünen/roten Punkt und „Verbindung testen“ je Zugang.",
- "sig": "MEUCIQDG/ogUVPTmqm/1Q3Rbgm03Qvf9JjHeFEJ7CbDefFaamAIgNzQtd8m9p6RWKfeEGhkDEuwAx3XIiDBK6/q9PPrptrE="
+ "versionCode": 86,
+ "versionName": "0.56.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.56.0.apk",
+ "sha256": "97e2aca90ce201c5ff3f72b69cc0573a24f158f2227aaf3edceaa60ce6449fd8",
+ "notes": "Zugang je Line wählen, Lines mit Nummern (Line 1, Line 2 …), neue Hilfe mit Anleitungen.",
+ "sig": "MEUCIFN0zF8L8cwa1db1enfwgJ63EZjQ07/AmZ0srmSiALP9AiEA5O3W8Vj6YNBRUdL8N+7fMI00IZQCZU5QB4MeUzcrElk="
 }
