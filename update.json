@@ -1,8 +1,8 @@
 {
- "versionCode": 81,
- "versionName": "0.51.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.51.0.apk",
- "sha256": "0827810110a1a775340d063c3b720731e41c03149619a15827f8cd4214ac7ece",
- "notes": "Startseite: gewählte Vereine als Logos je Liga, sonst „alle“.",
- "sig": "MEYCIQCWThiL3krK6N41KktXmXC0HrnK4Nq6HMGwuOcS9RniBwIhALGDHrGidgahT4CAZZrgm+sV6+5+bB0OQiVs2hjdIhkJ"
+ "versionCode": 82,
+ "versionName": "0.52.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.52.0.apk",
+ "sha256": "8ffd4323bb97b896c0df18e633aec7219ff4cdf788d8ac940366eba948e441f0",
+ "notes": "Verbindung prüfen (Internet oder Anbieter?) und Fehlercodes in leichter Sprache.",
+ "sig": "MEQCIAEixwRFzReg+YrA6Q/dTfG+wRxA6t84TKa0H1qLzVJgAiBIco5sSDlOa1ThriBOMzDmEaAhtJ8JJdPdHd05U9HYkQ=="
 }
