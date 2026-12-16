@@ -1,8 +1,8 @@
 {
- "versionCode": 75,
- "versionName": "0.48.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.48.1.apk",
- "sha256": "62606a7813948d634b4327f1fcc0abc3bc967139120094a72ff641a8fa68991b",
- "notes": "Schnellerer Line-Wechsel: gespeicherte Listen sofort, Neuladen im Hintergrund.",
- "sig": "MEQCIEp0oEkBsf00rhNS/inJuhM19PfU3T3MEjhLE0776yEoAiAN7yxjVzKy5ZeIuBZQouC11x1RqAGeF25Cs7YRdpRNfg=="
+ "versionCode": 76,
+ "versionName": "0.49.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.49.0.apk",
+ "sha256": "5b1b6254ef4fe3dfc7515e11a5ee85560d31a662e399785e87f6e0c0fe6660c2",
+ "notes": "Deutsche Sender in Live TV wie bei Vodafone GigaTV sortiert (HD/SD nacheinander).",
+ "sig": "MEYCIQCLbYHbDUgFZWizGvKwemOJr2ndgm3cmlLy2u9en/JBdQIhAK4GZrV3WCol8sNlybReN5g/bFHSZc8uz0uITToUc5bM"
 }
