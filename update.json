@@ -1,8 +1,8 @@
 {
- "versionCode": 82,
- "versionName": "0.52.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.52.0.apk",
- "sha256": "8ffd4323bb97b896c0df18e633aec7219ff4cdf788d8ac940366eba948e441f0",
- "notes": "Verbindung prüfen (Internet oder Anbieter?) und Fehlercodes in leichter Sprache.",
- "sig": "MEQCIAEixwRFzReg+YrA6Q/dTfG+wRxA6t84TKa0H1qLzVJgAiBIco5sSDlOa1ThriBOMzDmEaAhtJ8JJdPdHd05U9HYkQ=="
+ "versionCode": 83,
+ "versionName": "0.53.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.53.0.apk",
+ "sha256": "c939bc5d2103a9338892601a86547163560ba6c91de2e88fd4470e58ec6b1e1c",
+ "notes": "Lines werden beim Start geprüft: grüner oder roter Punkt neben dem Namen.",
+ "sig": "MEUCIBXpnc+rmaB5V37g4m+eG1xderpY682ZYNo/0Mopo16rAiEAhdCKQx3LJ2wB7qURHVnyWzLNUf7+dTg5xBw2CeqAyjI="
 }
