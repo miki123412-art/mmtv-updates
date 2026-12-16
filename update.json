@@ -1,8 +1,8 @@
 {
- "versionCode": 86,
- "versionName": "0.56.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.56.0.apk",
- "sha256": "97e2aca90ce201c5ff3f72b69cc0573a24f158f2227aaf3edceaa60ce6449fd8",
- "notes": "Zugang je Line wählen, Lines mit Nummern (Line 1, Line 2 …), neue Hilfe mit Anleitungen.",
- "sig": "MEUCIFN0zF8L8cwa1db1enfwgJ63EZjQ07/AmZ0srmSiALP9AiEA5O3W8Vj6YNBRUdL8N+7fMI00IZQCZU5QB4MeUzcrElk="
+ "versionCode": 87,
+ "versionName": "0.57.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.57.0.apk",
+ "sha256": "c00fb77a7d49ead1389df0841f2d1aba48b00d8693007d37d650fcc64cba816e",
+ "notes": "Kein Einfrieren mehr beim Start, Expertenmodus, Bild-Automatik für 4K/HDR.",
+ "sig": "MEUCIQDUQfSg+K+DExd71lZRZi8FbnRuhijdzWRx9eD2gk+rNQIgCO6sHJ4nDYGGAvL6m7dZmdEtw4e6l6J5ruLIIAp3u2Q="
 }
