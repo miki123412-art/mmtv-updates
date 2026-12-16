@@ -1,8 +1,8 @@
 {
- "versionCode": 79,
- "versionName": "0.50.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.50.0.apk",
- "sha256": "bd7448fe3719bfc88692cf0e8a07c615ad7f7f8e0b03e11068b093f9e6d9217e",
- "notes": "Vereinslogos bei Fußball und Eishockey.",
- "sig": "MEYCIQDfNPz0J+zTzNtLNB5A0kY/0GmkG1eb64QWWlmezpfs9QIhALWrQJKJX3G3vBlEHNSkXB8BqwfjvYKUY8rHmIP1KSA4"
+ "versionCode": 80,
+ "versionName": "0.50.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.50.1.apk",
+ "sha256": "43f7f20e689579a62371961b348b9967bbd6e397b6f9a800716a9052f4584901",
+ "notes": "Vereinslogos: DEL-Logos und fehlende Fußball-Logos werden jetzt geladen.",
+ "sig": "MEUCIFLhXeNS18RR1jVSNegyFe/jMudFZ5GIzj3ml4WccM4RAiEA8td0ksjsf0NXVRIWmahtLEMkQY9urlas+dP6MVFCrpQ="
 }
