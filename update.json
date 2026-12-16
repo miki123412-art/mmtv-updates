@@ -1,8 +1,8 @@
 {
- "versionCode": 73,
- "versionName": "0.47.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.47.0.apk",
- "sha256": "1bd7d42640ab159e24f8d50cce5594b907e6556e3764de68280d6c0fbb3d1119",
- "notes": "Startseite: neue Filme und neue Serien getrennt, aus allen Lines.",
- "sig": "MEUCIGNKvQFREKCvAeNlng65lFalk9pzXk6r73QtQjYqZmLZAiEAucleZCcRhqXQIR/sXzmJIAdqSxYNsNFCW2C99n6bkl0="
+ "versionCode": 74,
+ "versionName": "0.48.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.48.0.apk",
+ "sha256": "affa972bf540f82fe8d3db9b9cab6e182ba745384de8f5d8d04ed4beb8709689",
+ "notes": "Weiterschauen auf allen Geräten über die FRITZ!NAS.",
+ "sig": "MEUCIB869kiOKjRH5dx33M5kyz8B1cJuZ5YpjvO6/G2bI/hoAiEA0Bs19aps4jPnSAUtagkPm51aKUB8nPe1ljDCBZhw938="
 }
