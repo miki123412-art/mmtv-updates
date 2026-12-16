@@ -1,8 +1,8 @@
 {
- "versionCode": 84,
- "versionName": "0.54.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.54.0.apk",
- "sha256": "5387fc1d763036fbb4d091cc00416f8c8b064f90e2b11f5f5ebd573c243aa9c1",
- "notes": "Ersatzzugänge aus M3U-Link oder Zwischenablage einfügen; Line-Wechsel und Senderreihenfolge verbessert.",
- "sig": "MEUCIA1Zhi57Z2JnykFeB8w5pt7WK2LCLKTKWwMicA4EwN1IAiEAy54zZiT+TA4YzLFftdp5wZCI9Q8+LtWLBLI/iF6kTNM="
+ "versionCode": 85,
+ "versionName": "0.55.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.55.0.apk",
+ "sha256": "11459bc7d9eb4f82c419c955a3e675f00d14026641f30b07d3553dcee479211b",
+ "notes": "Ersatzzugänge mit eigenem grünen/roten Punkt und „Verbindung testen“ je Zugang.",
+ "sig": "MEUCIQDG/ogUVPTmqm/1Q3Rbgm03Qvf9JjHeFEJ7CbDefFaamAIgNzQtd8m9p6RWKfeEGhkDEuwAx3XIiDBK6/q9PPrptrE="
 }
