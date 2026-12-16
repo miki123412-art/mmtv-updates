@@ -1,8 +1,8 @@
 {
- "versionCode": 90,
- "versionName": "0.59.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.59.0.apk",
- "sha256": "8345b8411da75a4b6dd3d53f656b04c6fc4e3885ed0d9be0acf3400023bb52ff",
- "notes": "Ausführlichere Hilfe mit den Symbolen der App.",
- "sig": "MEQCIAOWPfqMTVEqMuaHaiwKbTKcr94YSx8XA7qKXQOEulOXAiBC9J9qpd99S7/Y3tmgAEOrmAa5ciDkclSXX1XKwEE97w=="
+ "versionCode": 91,
+ "versionName": "0.60.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.60.0.apk",
+ "sha256": "04e1ba22d2c7bea5ed5e04fb471e99224787bf4ff4d052c953dcf6a631b63817",
+ "notes": "Beim ersten Start Line von einem anderen Gerät empfangen.",
+ "sig": "MEYCIQCpH/rB5g8lGs4WJG5HZv+BqGwX1SEJrOL9cb4bf76GhAIhAIKpzRYH0evPP823HTs0Dw16YFZQR/P2B2iVhFSWavgb"
 }
