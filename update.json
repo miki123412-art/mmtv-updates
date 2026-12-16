@@ -1,8 +1,8 @@
 {
- "versionCode": 83,
- "versionName": "0.53.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.53.0.apk",
- "sha256": "c939bc5d2103a9338892601a86547163560ba6c91de2e88fd4470e58ec6b1e1c",
- "notes": "Lines werden beim Start geprüft: grüner oder roter Punkt neben dem Namen.",
- "sig": "MEUCIBXpnc+rmaB5V37g4m+eG1xderpY682ZYNo/0Mopo16rAiEAhdCKQx3LJ2wB7qURHVnyWzLNUf7+dTg5xBw2CeqAyjI="
+ "versionCode": 84,
+ "versionName": "0.54.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.54.0.apk",
+ "sha256": "5387fc1d763036fbb4d091cc00416f8c8b064f90e2b11f5f5ebd573c243aa9c1",
+ "notes": "Ersatzzugänge aus M3U-Link oder Zwischenablage einfügen; Line-Wechsel und Senderreihenfolge verbessert.",
+ "sig": "MEUCIA1Zhi57Z2JnykFeB8w5pt7WK2LCLKTKWwMicA4EwN1IAiEAy54zZiT+TA4YzLFftdp5wZCI9Q8+LtWLBLI/iF6kTNM="
 }
