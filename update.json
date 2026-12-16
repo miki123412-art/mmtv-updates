@@ -1,8 +1,8 @@
 {
- "versionCode": 72,
- "versionName": "0.46.3",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.46.3.apk",
- "sha256": "3d20ae2805d70472ba78e5c1f4d7bc51e2be1156bde43798b5ebc81723dd0c23",
- "notes": "Senderauswahl am Handy: erst Vorschau, dann Ansehen.",
- "sig": "MEQCIGuBamWwHRetgggGRBETWv2f76XevHwMuIeA2S0XNcp9AiAnqLFlvUUZR4F7vNAUUl5GMF2sACZ7a7Dzeh6zNkemUQ=="
+ "versionCode": 73,
+ "versionName": "0.47.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.47.0.apk",
+ "sha256": "1bd7d42640ab159e24f8d50cce5594b907e6556e3764de68280d6c0fbb3d1119",
+ "notes": "Startseite: neue Filme und neue Serien getrennt, aus allen Lines.",
+ "sig": "MEUCIGNKvQFREKCvAeNlng65lFalk9pzXk6r73QtQjYqZmLZAiEAucleZCcRhqXQIR/sXzmJIAdqSxYNsNFCW2C99n6bkl0="
 }
