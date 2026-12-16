@@ -1,8 +1,8 @@
 {
- "versionCode": 76,
- "versionName": "0.49.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.49.0.apk",
- "sha256": "5b1b6254ef4fe3dfc7515e11a5ee85560d31a662e399785e87f6e0c0fe6660c2",
- "notes": "Deutsche Sender in Live TV wie bei Vodafone GigaTV sortiert (HD/SD nacheinander).",
- "sig": "MEYCIQCLbYHbDUgFZWizGvKwemOJr2ndgm3cmlLy2u9en/JBdQIhAK4GZrV3WCol8sNlybReN5g/bFHSZc8uz0uITToUc5bM"
+ "versionCode": 77,
+ "versionName": "0.49.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.49.1.apk",
+ "sha256": "994a660c704403e2233d06028096310293efced7f55342a69043b5fffb65b569",
+ "notes": "Deutsche Sender wie bei Vodafone GigaTV sortiert. Mit Links zurück landet man wieder auf der letzten Kategorie, nach dem Vollbild auf dem letzten Sender.",
+ "sig": "MEYCIQDVSG3yRQIrKCefRk5USf6htc0ZNLCO7dzz9QoXhiFkhAIhAIkOJ+GmvI6Xjs7a3LWeQ/VDxptXWxuHGxwy9pGUwPjW"
 }
