@@ -1,8 +1,8 @@
 {
- "versionCode": 78,
- "versionName": "0.49.2",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.49.2.apk",
- "sha256": "14f37c5f8fa955bfea25bda0cacbe410b8c3dbc9429ad94d70d68cb7531a242e",
- "notes": "Fehler behoben: Kategorien klappten nach dem Line-Wechsel unter der falschen Line auf.",
- "sig": "MEUCIQDD0FpnbuI2gHfOg/QftH5S0jtby6eyJHTPedkzy+zg3wIgEJa8wcHZvwyF1NPKbUIWAos2RKS2sXcqlPUjVqS/1js="
+ "versionCode": 79,
+ "versionName": "0.50.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.50.0.apk",
+ "sha256": "bd7448fe3719bfc88692cf0e8a07c615ad7f7f8e0b03e11068b093f9e6d9217e",
+ "notes": "Vereinslogos bei Fußball und Eishockey.",
+ "sig": "MEYCIQDfNPz0J+zTzNtLNB5A0kY/0GmkG1eb64QWWlmezpfs9QIhALWrQJKJX3G3vBlEHNSkXB8BqwfjvYKUY8rHmIP1KSA4"
 }
