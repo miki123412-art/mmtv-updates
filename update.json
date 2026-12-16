@@ -1,8 +1,8 @@
 {
- "versionCode": 74,
- "versionName": "0.48.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.48.0.apk",
- "sha256": "affa972bf540f82fe8d3db9b9cab6e182ba745384de8f5d8d04ed4beb8709689",
- "notes": "Weiterschauen auf allen Geräten über die FRITZ!NAS.",
- "sig": "MEUCIB869kiOKjRH5dx33M5kyz8B1cJuZ5YpjvO6/G2bI/hoAiEA0Bs19aps4jPnSAUtagkPm51aKUB8nPe1ljDCBZhw938="
+ "versionCode": 75,
+ "versionName": "0.48.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.48.1.apk",
+ "sha256": "62606a7813948d634b4327f1fcc0abc3bc967139120094a72ff641a8fa68991b",
+ "notes": "Schnellerer Line-Wechsel: gespeicherte Listen sofort, Neuladen im Hintergrund.",
+ "sig": "MEQCIEp0oEkBsf00rhNS/inJuhM19PfU3T3MEjhLE0776yEoAiAN7yxjVzKy5ZeIuBZQouC11x1RqAGeF25Cs7YRdpRNfg=="
 }
