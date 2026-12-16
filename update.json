@@ -1,8 +1,8 @@
 {
- "versionCode": 80,
- "versionName": "0.50.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.50.1.apk",
- "sha256": "43f7f20e689579a62371961b348b9967bbd6e397b6f9a800716a9052f4584901",
- "notes": "Vereinslogos: DEL-Logos und fehlende Fußball-Logos werden jetzt geladen.",
- "sig": "MEUCIFLhXeNS18RR1jVSNegyFe/jMudFZ5GIzj3ml4WccM4RAiEA8td0ksjsf0NXVRIWmahtLEMkQY9urlas+dP6MVFCrpQ="
+ "versionCode": 81,
+ "versionName": "0.51.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.51.0.apk",
+ "sha256": "0827810110a1a775340d063c3b720731e41c03149619a15827f8cd4214ac7ece",
+ "notes": "Startseite: gewählte Vereine als Logos je Liga, sonst „alle“.",
+ "sig": "MEYCIQCWThiL3krK6N41KktXmXC0HrnK4Nq6HMGwuOcS9RniBwIhALGDHrGidgahT4CAZZrgm+sV6+5+bB0OQiVs2hjdIhkJ"
 }
