@@ -1,8 +1,8 @@
 {
- "versionCode": 91,
- "versionName": "0.60.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.60.0.apk",
- "sha256": "04e1ba22d2c7bea5ed5e04fb471e99224787bf4ff4d052c953dcf6a631b63817",
- "notes": "Beim ersten Start Line von einem anderen Gerät empfangen.",
- "sig": "MEYCIQCpH/rB5g8lGs4WJG5HZv+BqGwX1SEJrOL9cb4bf76GhAIhAIKpzRYH0evPP823HTs0Dw16YFZQR/P2B2iVhFSWavgb"
+ "versionCode": 92,
+ "versionName": "0.61.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.61.0.apk",
+ "sha256": "5c97e261d81ca4c22b5ddaf0f4d27e0a8511ffaf74fdb837c0f59c2a17674feb",
+ "notes": "Europapokal, eine Reihe je Liga, Sender aus festen Kategorien, FRITZ!NAS ausblendbar.",
+ "sig": "MEQCIAMUJKy0OFGNOiqY7bg1h+WyXOZLNBn63msvAfMyrPlTAiA1aFwB3vTgi3O4CXsd/0S6YYXDM7vrA01dukjJOP5EfQ=="
 }
