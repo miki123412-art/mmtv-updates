@@ -1,8 +1,8 @@
 {
- "versionCode": 89,
- "versionName": "0.58.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.58.0.apk",
- "sha256": "c54d14555192c79c6bc59cfde94f1c7d948a19c28d2cc87cb147f27e23d55d9e",
- "notes": "Ersatzzugang als Hauptzugang setzen; Knöpfe im Design passen ins Bild.",
- "sig": "MEYCIQD9XvULp2K91qTAJ6r4lPHTPo0YYB6opki+4MK/TJJafQIhAKuXagzX8HJW71gh6081QbGmwjf+hr2Sz9vceqUZn9mh"
+ "versionCode": 90,
+ "versionName": "0.59.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.59.0.apk",
+ "sha256": "8345b8411da75a4b6dd3d53f656b04c6fc4e3885ed0d9be0acf3400023bb52ff",
+ "notes": "Ausführlichere Hilfe mit den Symbolen der App.",
+ "sig": "MEQCIAOWPfqMTVEqMuaHaiwKbTKcr94YSx8XA7qKXQOEulOXAiBC9J9qpd99S7/Y3tmgAEOrmAa5ciDkclSXX1XKwEE97w=="
 }
