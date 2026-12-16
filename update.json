@@ -1,8 +1,8 @@
 {
- "versionCode": 87,
- "versionName": "0.57.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.57.0.apk",
- "sha256": "c00fb77a7d49ead1389df0841f2d1aba48b00d8693007d37d650fcc64cba816e",
- "notes": "Kein Einfrieren mehr beim Start, Expertenmodus, Bild-Automatik für 4K/HDR.",
- "sig": "MEUCIQDUQfSg+K+DExd71lZRZi8FbnRuhijdzWRx9eD2gk+rNQIgCO6sHJ4nDYGGAvL6m7dZmdEtw4e6l6J5ruLIIAp3u2Q="
+ "versionCode": 88,
+ "versionName": "0.57.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.57.1.apk",
+ "sha256": "c2af1103d6ebabf6042283a4a705c7777781765eed26d8b617432dd6a6e7eedb",
+ "notes": "Expertenmodus-Schalter ganz oben in den Einstellungen.",
+ "sig": "MEUCIQCmfMTNV+rnmUpajtOKlAPslVDv687cDmCZOqBV1v6DbgIgI667/HArLzUM/+inz8wu3w/3BC6JizD79yR0tedpHP8="
 }
