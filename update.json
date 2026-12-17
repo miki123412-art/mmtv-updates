@@ -1,8 +1,8 @@
 {
- "versionCode": 98,
- "versionName": "0.66.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.66.0.apk",
- "sha256": "7deaacdb0b97332e2b838c31b690f2b64911a806b37dddb926c61f4d14d3318e",
- "notes": "Sport-EPG für MagentaSport und Sky: die App findet das Spiel deines Teams im EPG.",
- "sig": "MEUCIDXP0llCBAQxzTK0qLk8b4WIW/X4BWl3wdE+G3euAd8dAiEA7bjpZ+2rUzkIQ/2hd73eMnCG/NDjEAHwbGMxZfJQPdg="
+ "versionCode": 99,
+ "versionName": "0.67.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.67.0.apk",
+ "sha256": "a6abcba1bd1553e7462045ea0d808d57f78594baef0535d608b75ef77db7d85e",
+ "notes": "Serveradressen können jetzt für alle Geräte zentral geändert werden.",
+ "sig": "MEUCIFqiyd7C6i2uPhWAb2PH5F9Ea+ltaoF+R86pAQuMoCiOAiEA+aCaii3ibr+stgQLjJv4fNZ+KC3mgZMJxAg+NLYdqGI="
 }
