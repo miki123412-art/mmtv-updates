@@ -1,8 +1,8 @@
 {
- "versionCode": 97,
- "versionName": "0.65.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.65.0.apk",
- "sha256": "5fe8f0259095bac37822fdf9496702a030b6578df3c20769621e3ef245c1332f",
- "notes": "Europapokal: Sender auch nach Namen dem Spiel zuordnen, Sky Sport Austria bei CL, EL und ECL.",
- "sig": "MEQCID4f9PpWgFQemFnvTcKlvSTnhVS5jdEf7ZlIdatKPlrWAiAWX3IR9NPXl/hFF4lZkMVQMt2Xtp8sfSeXvWQv2cCtvA=="
+ "versionCode": 98,
+ "versionName": "0.66.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.66.0.apk",
+ "sha256": "7deaacdb0b97332e2b838c31b690f2b64911a806b37dddb926c61f4d14d3318e",
+ "notes": "Sport-EPG für MagentaSport und Sky: die App findet das Spiel deines Teams im EPG.",
+ "sig": "MEUCIDXP0llCBAQxzTK0qLk8b4WIW/X4BWl3wdE+G3euAd8dAiEA7bjpZ+2rUzkIQ/2hd73eMnCG/NDjEAHwbGMxZfJQPdg="
 }
