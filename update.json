@@ -1,8 +1,8 @@
 {
- "versionCode": 94,
- "versionName": "0.63.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.63.0.apk",
- "sha256": "891198b556f8994acc2fdb1986b3914b987b9ecd5714d430072cc309852d7fe2",
- "notes": "EPG-Zeile in der Senderwahl, Sender aus dem EPG, Sky Sport Austria, 3. Liga aus Magenta PPV.",
- "sig": "MEQCIHn4s6+3pNnfwyUHSa0SzFTyEon8eyJG7VN+id8a22e4AiA323kxmJURdrA23foy/09EqA1gJ1sC+KCzYflPyNyHDg=="
+ "versionCode": 95,
+ "versionName": "0.63.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.63.1.apk",
+ "sha256": "0597331f608a8e320ba6cede36752a8c959f3ae7f887f99851bbddb21bd8a38e",
+ "notes": "Fernhilfe: Tasten funktionieren jetzt dauerhaft.",
+ "sig": "MEYCIQC9msjW+Gmd59Hi4zf/omABg1nvTfxQjDfKJqOhgk7j8wIhAKT+YQKpAtE1rkgw9aVZ1JQ2BDZnemYNwCLAyEhAk9i7"
 }
