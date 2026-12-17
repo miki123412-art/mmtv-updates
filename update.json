@@ -1,8 +1,8 @@
 {
- "versionCode": 93,
- "versionName": "0.62.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.62.0.apk",
- "sha256": "25289c24bd38034e001bbe98dae1e02e63e365d6bce1d2228df0c3f6ddc4288c",
- "notes": "Sport-Modus-Schalter, DEL ohne RAW, DAZN Bar zuerst bei der Bundesliga.",
- "sig": "MEUCIQDGY2PGOlrstJblUIcNK+3dPOCxz0hFn8OoiBKETepe9AIgAXA/MNQ+FAdode6KlVHMFPWiLuEaWJoWZxF0gXTdQyU="
+ "versionCode": 94,
+ "versionName": "0.63.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.63.0.apk",
+ "sha256": "891198b556f8994acc2fdb1986b3914b987b9ecd5714d430072cc309852d7fe2",
+ "notes": "EPG-Zeile in der Senderwahl, Sender aus dem EPG, Sky Sport Austria, 3. Liga aus Magenta PPV.",
+ "sig": "MEQCIHn4s6+3pNnfwyUHSa0SzFTyEon8eyJG7VN+id8a22e4AiA323kxmJURdrA23foy/09EqA1gJ1sC+KCzYflPyNyHDg=="
 }
