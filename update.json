@@ -1,8 +1,8 @@
 {
- "versionCode": 95,
- "versionName": "0.63.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.63.1.apk",
- "sha256": "0597331f608a8e320ba6cede36752a8c959f3ae7f887f99851bbddb21bd8a38e",
- "notes": "Fernhilfe: Tasten funktionieren jetzt dauerhaft.",
- "sig": "MEYCIQC9msjW+Gmd59Hi4zf/omABg1nvTfxQjDfKJqOhgk7j8wIhAKT+YQKpAtE1rkgw9aVZ1JQ2BDZnemYNwCLAyEhAk9i7"
+ "versionCode": 96,
+ "versionName": "0.64.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.64.0.apk",
+ "sha256": "aa3bc700d40d5486bc80be59c075c2fe6c56f7f2763fddc0fc2c82a685f7fe20",
+ "notes": "Seitenleiste: Knopf neben jeder Line lädt die Playlist neu.",
+ "sig": "MEYCIQD/r7HOnstyBItdbPt27GUZCinBzWRBgdlD2e5QJRFTigIhAMmK6IC9r4fF22iqffbP80RCAEhWGQi52ds03ZEkrs70"
 }
