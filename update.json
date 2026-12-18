@@ -1,8 +1,8 @@
 {
- "versionCode": 100,
- "versionName": "0.68.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.68.0.apk",
- "sha256": "637dbe2c7765fb26f6ea4fe023b214f645966c648b86437c76a7963cf2a0fd44",
- "notes": "Hilfe scrollbar, Favoriten sortierbar, neue Filme als Favorit, Fernhilfe auf der Startseite.",
- "sig": "MEUCICCesbLV1PnfoqdIBiH3+ClyXwg0ZykNF0/dtQL2WZLYAiEA7roZqafun0RRsef29nfjD5E0BvTqDxHovGWmPqqy8y8="
+ "versionCode": 101,
+ "versionName": "0.68.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.68.1.apk",
+ "sha256": "0cd020b30a398bb50380b0ef6e758f8a059f795de0d6e74e96ed4d3a8bb927a6",
+ "notes": "Spielplan und Vereine auf älteren Fire TV Sticks.",
+ "sig": "MEUCIQDvvMDBitIsIvTdqgzwtn1DwyNX7qhDPF2f8ceCfVNmTQIgaTFjrt6ltRAvqi70Fv2oF6oOM1Wi8ht8mNjduAS46AM="
 }
