@@ -1,8 +1,8 @@
 {
- "versionCode": 99,
- "versionName": "0.67.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.67.0.apk",
- "sha256": "a6abcba1bd1553e7462045ea0d808d57f78594baef0535d608b75ef77db7d85e",
- "notes": "Serveradressen können jetzt für alle Geräte zentral geändert werden.",
- "sig": "MEUCIFqiyd7C6i2uPhWAb2PH5F9Ea+ltaoF+R86pAQuMoCiOAiEA+aCaii3ibr+stgQLjJv4fNZ+KC3mgZMJxAg+NLYdqGI="
+ "versionCode": 100,
+ "versionName": "0.68.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.68.0.apk",
+ "sha256": "637dbe2c7765fb26f6ea4fe023b214f645966c648b86437c76a7963cf2a0fd44",
+ "notes": "Hilfe scrollbar, Favoriten sortierbar, neue Filme als Favorit, Fernhilfe auf der Startseite.",
+ "sig": "MEUCICCesbLV1PnfoqdIBiH3+ClyXwg0ZykNF0/dtQL2WZLYAiEA7roZqafun0RRsef29nfjD5E0BvTqDxHovGWmPqqy8y8="
 }
