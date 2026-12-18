@@ -1,8 +1,8 @@
 {
- "versionCode": 101,
- "versionName": "0.68.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.68.1.apk",
- "sha256": "0cd020b30a398bb50380b0ef6e758f8a059f795de0d6e74e96ed4d3a8bb927a6",
- "notes": "Spielplan und Vereine auf älteren Fire TV Sticks.",
- "sig": "MEUCIQDvvMDBitIsIvTdqgzwtn1DwyNX7qhDPF2f8ceCfVNmTQIgaTFjrt6ltRAvqi70Fv2oF6oOM1Wi8ht8mNjduAS46AM="
+ "versionCode": 102,
+ "versionName": "0.69.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.69.0.apk",
+ "sha256": "60efb85af70aa55654547a9efbed17c84ab79acb8fb75600fdfce09e45dc91f1",
+ "notes": "Nach jedem Update zeigt mmTV beim Öffnen, was neu ist.",
+ "sig": "MEUCIQC0cbQxKzwSM8P6TD3I+jggg45McehcjLkV4GNvmRnTdgIgalLQ4G4G1uk4OrYgsimEsfi7temrYdouh33Ll9bVyA4="
 }
