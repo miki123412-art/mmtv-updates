@@ -1,8 +1,8 @@
 {
- "versionCode": 105,
- "versionName": "0.70.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.70.1.apk",
- "sha256": "3e8df80e5a23e46f1919fada90621ea85623ea5196e932f52cfabfc614e7e320",
- "notes": "Spiele auch über das Stadion erkennen; Fenster halten die Auswahl fest.",
- "sig": "MEQCIAkhtP8jP/ioTswmDeKUu7YpR1B+3qb0DUJctGyVMUIVAiBgyQM+SYPZEMvMaPlqzfi7kh8HZNBaXyBHnEGXPpNUug=="
+ "versionCode": 106,
+ "versionName": "0.70.2",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.70.2.apk",
+ "sha256": "4d92a55afd6d60a6fd195fb4b5242012d4f076e7ec899e7a624f3e9dff5019e6",
+ "notes": "Magenta Sport: Programm jetzt auch von den myTeamTV-Sendern (Sport 1 bis 18).",
+ "sig": "MEYCIQCwX7ezTl3MayP7NfyuahpS9ljMQJQSm6ghTPJtottZrQIhAO6j4wPVox+BA5O/gZkZYmNb4DTCOkP+wWRP8K1NYCVv"
 }
