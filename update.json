@@ -1,8 +1,8 @@
 {
- "versionCode": 103,
- "versionName": "0.69.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.69.1.apk",
- "sha256": "7e121b1292403c07480fc2f3142c1c253f676c307aa5107cb658e4dcde9ad4a1",
- "notes": "Line per Code annehmen: Auswahl springt sicher auf Annehmen.",
- "sig": "MEUCIQCDOn+YhhyixzJWyP96wjnYGkb9erWyck8Kujre2FZIxwIgG9vETm9tNDTkG5JK0xIew2VEi873W5XiFwBNla7AAAQ="
+ "versionCode": 104,
+ "versionName": "0.70.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.70.0.apk",
+ "sha256": "0c0b6ee35027c692c18fa18acce5b57d78579de102c90ce7b32352148f466f91",
+ "notes": "1. und 2. Liga: Spiel auch über die Stadt in der EPG-Beschreibung erkennen.",
+ "sig": "MEUCIEwDhYztNAMZ0EPw8HAXySNeN+2Of5VAN2GCRJ3KCM4VAiEAnqXLqe9SyHqP2Pvklb/8Ny57vS3C5wlZlZcAYCDj2Jc="
 }
