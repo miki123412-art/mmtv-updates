@@ -1,8 +1,8 @@
 {
- "versionCode": 108,
- "versionName": "0.70.4",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.70.4.apk",
- "sha256": "006209c61343b21a37094e184b064161545f06bded3183e25c2090922d4a5d78",
- "notes": "Handy: Startseite aufgeräumt (Hinweis unter der Überschrift, keine großen Lücken mehr).",
- "sig": "MEYCIQC5UyZCje0MNBwUYJdLphy7DtcTPmRbo4DvjxE3oy4FNQIhAOk9TzVNKaepsChdh2WWTmyCsQnCLdNm5MmkE0SlQtMS"
+ "versionCode": 109,
+ "versionName": "0.71.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.71.0.apk",
+ "sha256": "33f4dfbdbdeef4f862748f50e1c097486befbc06925e9d9417de5d532e14472c",
+ "notes": "Schneller umschalten: Weiterleitungen des Anbieters werden gemerkt. Technische Infos zeigen die Umschaltzeit.",
+ "sig": "MEUCIDhJR4lrxUXXVbRm+T2mB45WIjciZ7y1dQmGSU6LeHKrAiEA1nHAtBUxTe23d1wKz8NnrP01kthJIKSSoMOCdlLR7ak="
 }
