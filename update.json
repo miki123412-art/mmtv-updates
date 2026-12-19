@@ -1,8 +1,8 @@
 {
- "versionCode": 113,
- "versionName": "0.74.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.74.0.apk",
- "sha256": "af6d3a69b7ea84678a6c85bf81b34f347b8f1b7502e0bb78ab53706093de98f4",
- "notes": "Neu: Tasten der Fernbedienung frei belegen (Einstellungen → Fernbedienung).",
- "sig": "MEUCIQCWWCAHUQzXxxinCRkAd3KH1Ye3qi/PfyIL8d/vyt2RyQIgesn/mV93gpECo8R1sLypzt5FgQdbv8awm1o3whwI4Bo="
+ "versionCode": 114,
+ "versionName": "0.75.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.75.0.apk",
+ "sha256": "4797b6fb4fabed9b59bfbe4f3e65a1c6d9d07fd4df57ff891da49c74d4d25192",
+ "notes": "Neu: Film- und Serien-Infos von TMDB (deutsch). Schlüssel unter Einstellungen → Film- & Serien-Infos.",
+ "sig": "MEUCIQDOP8cwNjvLKoQfZaGRW/hfxovXYhNWfJcQyg5S+AARqAIgCHdwF068VdYNAta9cqvAQvSXJkQ1qsi+6MPFq3qFu68="
 }
