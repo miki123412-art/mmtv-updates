@@ -1,8 +1,8 @@
 {
- "versionCode": 111,
- "versionName": "0.72.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.72.0.apk",
- "sha256": "84f7c2ef4f0070dcbb79b9043d49f16bfc4a33e9a7c7c28bbd8601dc4b56b7d9",
- "notes": "Live-Pause: Live TV anhalten und später weiterschauen.",
- "sig": "MEQCHwlyVp+t4pkpv+xEjpVhv3n0fugya23jBVPV0IgWpDACIQChoq5vF19WNElXlXRFtcgc073PguW4d8SvgmAkvghv5w=="
+ "versionCode": 112,
+ "versionName": "0.73.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.73.0.apk",
+ "sha256": "5141903fd6088d78edfa6bb85fb1cda0917002dc595815842110da96b3c01a9d",
+ "notes": "Neu: Sichern & Übertragen – Lines, Favoriten und Einstellungen auf NAS oder als Datei sichern.",
+ "sig": "MEQCID/5wh891KJERrzuwgVt+Z9tfEknFASsZUWEAWBQCj4yAiBXhiDEfgOnwv4Nbdk5rMxHiVPr2susAjrx1IL9nPuEAg=="
 }
