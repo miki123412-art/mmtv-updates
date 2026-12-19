@@ -1,8 +1,8 @@
 {
- "versionCode": 115,
- "versionName": "0.76.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.76.0.apk",
- "sha256": "dc10975ee418c472e60b4b7ade0531e88c97bd4906575a6788deb73ca03e7bbf",
- "notes": "Genre-Abgleich im Internet, ähnliche Filme und Serien, mehr Infos von Wikidata und iTunes.",
- "sig": "MEUCIQD4eZ+tBzniRqZh5+IQuu5ubWalK3m7Jxa/U/NQeK+qSgIgJeHCl3yjd0LD5N+xLaYQRR8ReH1lSH/5GROcsPF9MAA="
+ "versionCode": 116,
+ "versionName": "0.76.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.76.1.apk",
+ "sha256": "f9ae1b431f9ee550e15df5300a2119b678311cc1915363449da66da642094e41",
+ "notes": "Genre-Abgleich läuft jetzt auch im Hintergrund, wenn mmTV geschlossen ist.",
+ "sig": "MEUCIATGj5jnhOPYF21pRaQfOlNnGwCfvqe7DemI+wqbefdCAiEAn6dcIXrTwW1TiiGbonvpIJo+lKeABdFT+OQHILwvGrI="
 }
