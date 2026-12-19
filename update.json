@@ -1,8 +1,8 @@
 {
- "versionCode": 109,
- "versionName": "0.71.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.71.0.apk",
- "sha256": "33f4dfbdbdeef4f862748f50e1c097486befbc06925e9d9417de5d532e14472c",
- "notes": "Schneller umschalten: Weiterleitungen des Anbieters werden gemerkt. Technische Infos zeigen die Umschaltzeit.",
- "sig": "MEUCIDhJR4lrxUXXVbRm+T2mB45WIjciZ7y1dQmGSU6LeHKrAiEA1nHAtBUxTe23d1wKz8NnrP01kthJIKSSoMOCdlLR7ak="
+ "versionCode": 110,
+ "versionName": "0.71.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.71.1.apk",
+ "sha256": "4916c4ed0787e5adefbf5c146a277ccea30ca69a8fe99591cd6bd828a7fe2bc1",
+ "notes": "Schneller umschalten: Die App lernt, wie lange Weiterleitungen deines Anbieters gelten.",
+ "sig": "MEUCIQDYNd5RKJdH1jgdzGo9mVXNXIbWWT1n+bOFTOd27raS6QIgSZ9dnew/FVjWotDjn//5Ch4ir82d/ti7X5Sbne9EZU0="
 }
