@@ -1,8 +1,8 @@
 {
- "versionCode": 114,
- "versionName": "0.75.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.75.0.apk",
- "sha256": "4797b6fb4fabed9b59bfbe4f3e65a1c6d9d07fd4df57ff891da49c74d4d25192",
- "notes": "Neu: Film- und Serien-Infos von TMDB (deutsch). Schlüssel unter Einstellungen → Film- & Serien-Infos.",
- "sig": "MEUCIQDOP8cwNjvLKoQfZaGRW/hfxovXYhNWfJcQyg5S+AARqAIgCHdwF068VdYNAta9cqvAQvSXJkQ1qsi+6MPFq3qFu68="
+ "versionCode": 115,
+ "versionName": "0.76.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.76.0.apk",
+ "sha256": "dc10975ee418c472e60b4b7ade0531e88c97bd4906575a6788deb73ca03e7bbf",
+ "notes": "Genre-Abgleich im Internet, ähnliche Filme und Serien, mehr Infos von Wikidata und iTunes.",
+ "sig": "MEUCIQD4eZ+tBzniRqZh5+IQuu5ubWalK3m7Jxa/U/NQeK+qSgIgJeHCl3yjd0LD5N+xLaYQRR8ReH1lSH/5GROcsPF9MAA="
 }
