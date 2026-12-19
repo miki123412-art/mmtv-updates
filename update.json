@@ -1,8 +1,8 @@
 {
- "versionCode": 107,
- "versionName": "0.70.3",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.70.3.apk",
- "sha256": "e5db948221cbaa4847432e6f3ef1151f3a34cee3ed126cb24ebd84ad3d707801",
- "notes": "Handy: Lines-Liste in den Einstellungen übersichtlicher (Name in einer Zeile, Knöpfe darunter).",
- "sig": "MEUCIQDG4YT/2W9PXzIQ4DOABAvvUKD2xF+BWMbl0QzEUIkRrgIgAKr5uFFDUATO7rl+SKunkh3vNrVeRv0IU2x7t3nvNEk="
+ "versionCode": 108,
+ "versionName": "0.70.4",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.70.4.apk",
+ "sha256": "006209c61343b21a37094e184b064161545f06bded3183e25c2090922d4a5d78",
+ "notes": "Handy: Startseite aufgeräumt (Hinweis unter der Überschrift, keine großen Lücken mehr).",
+ "sig": "MEYCIQC5UyZCje0MNBwUYJdLphy7DtcTPmRbo4DvjxE3oy4FNQIhAOk9TzVNKaepsChdh2WWTmyCsQnCLdNm5MmkE0SlQtMS"
 }
