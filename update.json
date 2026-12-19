@@ -1,8 +1,8 @@
 {
- "versionCode": 127,
- "versionName": "0.80.2",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.80.2.apk",
- "sha256": "3904bee6309dc513d913edc07fc43d633a51b84e7007baf7e90c22a0809ab7e6",
- "notes": "Fußball: echter Live-Spielstand mit Minute (ESPN).",
- "sig": "MEQCIBPr0GkmYRD8TuD1i7cS0uQMwpAsxc2siB9C9d9ZFsQTAiBG8JIyAAq3ZNwUEuhOjDBd26GGt95XSnxaLhSn3Wf+fw=="
+ "versionCode": 128,
+ "versionName": "0.81.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.81.0.apk",
+ "sha256": "e12e75cd194ddeafa7bd3ad59541e1bfc7e7773b00569420d59a5fab6ed71d4d",
+ "notes": "Neu: Konferenz-Knopf auf der Startseite vor den Live-Spielen.",
+ "sig": "MEYCIQCudh/2KmBez+F5HYFcMeRs6AqgJB1u3xNOfoCgy/RHrAIhANFpFPdwHp6DGKLMnbr+JxTT5RPRdob0pbZF04kO2u3n"
 }
