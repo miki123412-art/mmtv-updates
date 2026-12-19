@@ -1,8 +1,8 @@
 {
- "versionCode": 131,
- "versionName": "0.82.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.82.1.apk",
- "sha256": "9ca6bc132f823c973794b1fe7ad083805336acd19d9af1163052b8d1b8a2b4a6",
- "notes": "Folgen aus anderen Lines jetzt bei jeder Serie, mit Hinweis wenn nichts gefunden.",
- "sig": "MEQCIESEddFV6o/0DuMZ2b5gp1q5qKmkE0WBHg8mwoZttKGCAiBrbe6ha6Wt7hof5BkDSH4lN9oZJOyYd2NQ6Q2lEtm8VA=="
+ "versionCode": 132,
+ "versionName": "0.83.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.83.0.apk",
+ "sha256": "59c3adad5dad161c2720f9a933af98b72fdcbf758568457690a4d5b27c67ca50",
+ "notes": "NFL, NHL und NBA im Sport, Kindersicherung mit PIN, externer Player (VLC) und Decoder-Wahl.",
+ "sig": "MEUCIARb8oQmmpcGCnkLoB9Tos8pgEz+VMkl3RW9RFFUVPnGAiEA9sVtwBt8OaxwFLaXqQx53WmdEZAwVStOwqSezRHnY4k="
 }
