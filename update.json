@@ -1,8 +1,8 @@
 {
- "versionCode": 119,
- "versionName": "0.78.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.78.1.apk",
- "sha256": "c1985d99b93d3cc22955ae7cd7b136195c2273c2ea8eae1092bc27c83a5bae26",
- "notes": "Genre-Abgleich deutlich schneller, mit Anzeige wie viele Titel fertig sind.",
- "sig": "MEUCIQD4zOT7S4Z1YXl21uLuXcg0fRfew0HO4Ttwcr3U1aiUCgIgGAyRxvnkWBizD7QTewCI6xWffOa6gv7TUYS64eNfyoQ="
+ "versionCode": 120,
+ "versionName": "0.78.2",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.78.2.apk",
+ "sha256": "35a804e725f52dc0bfbd59ca47b1930d6567751539bd876fa9103a3647bd64fa",
+ "notes": "Fehler behoben: Einfrieren mit der Genre-Ansicht auf dem Fire TV.",
+ "sig": "MEUCIGa+3LKxya1laEsOJczGfoSTSSXiCdFW+pnWHg0YhFOUAiEA77HeJFBPQGcFh/a9z+qicTycpPPIpG3gnLOVZx8XrR8="
 }
