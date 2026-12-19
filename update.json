@@ -1,8 +1,8 @@
 {
- "versionCode": 116,
- "versionName": "0.76.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.76.1.apk",
- "sha256": "f9ae1b431f9ee550e15df5300a2119b678311cc1915363449da66da642094e41",
- "notes": "Genre-Abgleich läuft jetzt auch im Hintergrund, wenn mmTV geschlossen ist.",
- "sig": "MEUCIATGj5jnhOPYF21pRaQfOlNnGwCfvqe7DemI+wqbefdCAiEAn6dcIXrTwW1TiiGbonvpIJo+lKeABdFT+OQHILwvGrI="
+ "versionCode": 117,
+ "versionName": "0.77.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.77.0.apk",
+ "sha256": "5069318ab292d77420b336e7ada6b777e636b54965457c27f34bcc724c514ad8",
+ "notes": "Neu: Einstellungen → Features. Alle Funktionen mit Inhaltsverzeichnis und Erklärungen.",
+ "sig": "MEQCIHRujnMbhN/CKV0LDkoCOabq47j2FxfMZm0yjkExZwp2AiAPDX1FcLT39mAhof9B651CwBUyeAm1pKnd9HVVdIzA4A=="
 }
