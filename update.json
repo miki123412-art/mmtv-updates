@@ -1,8 +1,8 @@
 {
- "versionCode": 112,
- "versionName": "0.73.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.73.0.apk",
- "sha256": "5141903fd6088d78edfa6bb85fb1cda0917002dc595815842110da96b3c01a9d",
- "notes": "Neu: Sichern & Übertragen – Lines, Favoriten und Einstellungen auf NAS oder als Datei sichern.",
- "sig": "MEQCID/5wh891KJERrzuwgVt+Z9tfEknFASsZUWEAWBQCj4yAiBXhiDEfgOnwv4Nbdk5rMxHiVPr2susAjrx1IL9nPuEAg=="
+ "versionCode": 113,
+ "versionName": "0.74.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.74.0.apk",
+ "sha256": "af6d3a69b7ea84678a6c85bf81b34f347b8f1b7502e0bb78ab53706093de98f4",
+ "notes": "Neu: Tasten der Fernbedienung frei belegen (Einstellungen → Fernbedienung).",
+ "sig": "MEUCIQCWWCAHUQzXxxinCRkAd3KH1Ye3qi/PfyIL8d/vyt2RyQIgesn/mV93gpECo8R1sLypzt5FgQdbv8awm1o3whwI4Bo="
 }
