@@ -1,8 +1,8 @@
 {
- "versionCode": 118,
- "versionName": "0.78.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.78.0.apk",
- "sha256": "1bdc3ef4316b356e1f8afccaca102093d5f3888e068a5bd25d32f6b0691e36f4",
- "notes": "Timeshift im Live TV (5 Minuten zurück/vor, Sendung von Anfang an) und DNS over HTTPS.",
- "sig": "MEUCIAI05kdpXtMoNrxi9D/dGnEUW/tpUMFFDU3Luh3ef2E9AiEAoZy1LIdMTT89T72UHzWwAfAN8gqWI3++cdUn/C3nxhQ="
+ "versionCode": 119,
+ "versionName": "0.78.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.78.1.apk",
+ "sha256": "c1985d99b93d3cc22955ae7cd7b136195c2273c2ea8eae1092bc27c83a5bae26",
+ "notes": "Genre-Abgleich deutlich schneller, mit Anzeige wie viele Titel fertig sind.",
+ "sig": "MEUCIQD4zOT7S4Z1YXl21uLuXcg0fRfew0HO4Ttwcr3U1aiUCgIgGAyRxvnkWBizD7QTewCI6xWffOa6gv7TUYS64eNfyoQ="
 }
