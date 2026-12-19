@@ -1,8 +1,8 @@
 {
- "versionCode": 122,
- "versionName": "0.79.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.79.0.apk",
- "sha256": "42e1010d42b45cbcab46bab5db8aa6bd6a97570f8ad6ec32c78052c2f1a91863",
- "notes": "Freier EPG fest eingebaut, EPG vorladen (1–3 Tage oder alles), M3U-Feld ohne Test-Liste.",
- "sig": "MEQCIB1fFuOSpZsXluXvf1iCCDRsQEZ/rQN4PCo0wwhGYSDeAiAfbvq3e/RK2MHLVPUWXn6ziifVlRASnn3qUpOSBglJDA=="
+ "versionCode": 123,
+ "versionName": "0.79.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.79.1.apk",
+ "sha256": "4d8f13acd6b2872da307f2cb2a74d28cf8cbf60eab3c53851f7708261f86166e",
+ "notes": "Weniger Filme ohne Genre: Genre aus der Film-Ansicht wird übernommen, Abgleich sucht auch bei iTunes und beim Anbieter. Name bei neuer Line leer.",
+ "sig": "MEYCIQCFujvHg5iFW8j0P3PkWWWDLUKdgHI+WzwRaIB1jteyGgIhAJpIm43V3AxxTmWCA4Na9mKTxFCndNaX6gYLcieB6BSU"
 }
