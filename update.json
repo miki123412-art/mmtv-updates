@@ -1,8 +1,8 @@
 {
- "versionCode": 125,
- "versionName": "0.80.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.80.0.apk",
- "sha256": "f67a93a7187affc1cc8f66beafbe27cbf526c18bbb2e5e978f2e051303cdacb6",
- "notes": "Fußball mit Live-Stand, Live-Knopf öffnet Senderliste, alle Kategorien im Vollbild, Bewertung auf Postern.",
- "sig": "MEQCIC1SHJP/Gf2onMz2QLriw7+Ws5m253YRhh9zwsB7pzDGAiAov87uT+tiTEWRVf2BcWVJcYFtNCmFudF1MzR/0y3UpA=="
+ "versionCode": 126,
+ "versionName": "0.80.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.80.1.apk",
+ "sha256": "3264a1723d7cb283782db6fb2d79c8415841900872beda01de3905cea931ffb2",
+ "notes": "Genre-Fortschritt ganz lesbar, zurück aus Film bleibt in der Kategorie.",
+ "sig": "MEUCIQClNml6Ybu6Wkztz53s59PfkZI+hDoJKQRgp3xWopnawwIgJOKLEkkubVdt0fIQoI/gDNyyNiSH6VskUiOz/KWf1m4="
 }
