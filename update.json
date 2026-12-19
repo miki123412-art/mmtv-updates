@@ -1,8 +1,8 @@
 {
- "versionCode": 123,
- "versionName": "0.79.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.79.1.apk",
- "sha256": "4d8f13acd6b2872da307f2cb2a74d28cf8cbf60eab3c53851f7708261f86166e",
- "notes": "Weniger Filme ohne Genre: Genre aus der Film-Ansicht wird übernommen, Abgleich sucht auch bei iTunes und beim Anbieter. Name bei neuer Line leer.",
- "sig": "MEYCIQCFujvHg5iFW8j0P3PkWWWDLUKdgHI+WzwRaIB1jteyGgIhAJpIm43V3AxxTmWCA4Na9mKTxFCndNaX6gYLcieB6BSU"
+ "versionCode": 124,
+ "versionName": "0.79.2",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.79.2.apk",
+ "sha256": "d105a196b98e69fb938949c8221814c232fa8d6e55c45424c200183f332ec835",
+ "notes": "Genre-Abgleich schneller (Anbieter wird gleichzeitig gefragt), Fortschritt zeigt Titel mit Genre.",
+ "sig": "MEQCIEMrAxkkOoAHxD/heWjS4JmUrhSKUWqqHlTImFq/RpOOAiAYrWJhoJBYxNCRoyJ1t7Vj4TRTc2n40rlnCiRe53DRgw=="
 }
