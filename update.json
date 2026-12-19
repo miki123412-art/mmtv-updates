@@ -1,8 +1,8 @@
 {
- "versionCode": 120,
- "versionName": "0.78.2",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.78.2.apk",
- "sha256": "35a804e725f52dc0bfbd59ca47b1930d6567751539bd876fa9103a3647bd64fa",
- "notes": "Fehler behoben: Einfrieren mit der Genre-Ansicht auf dem Fire TV.",
- "sig": "MEUCIGa+3LKxya1laEsOJczGfoSTSSXiCdFW+pnWHg0YhFOUAiEA77HeJFBPQGcFh/a9z+qicTycpPPIpG3gnLOVZx8XrR8="
+ "versionCode": 121,
+ "versionName": "0.78.3",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.78.3.apk",
+ "sha256": "df253d79724b37ebaa19949436aa07c0c67398ce6e6b1021fe9fa49bfe21c6de",
+ "notes": "DNS over HTTPS wieder entfernt (Fehler 403 bei manchen Anbietern).",
+ "sig": "MEUCIQCurLORi1SfjmicIrwNIQkJcaOgqZeVeiCuy2sX0jJwBQIgEPwg3qjw8MPehurAkc+GpOXYkMjZyYaPCcB8fFl8WTA="
 }
