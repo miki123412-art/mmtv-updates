@@ -1,8 +1,8 @@
 {
- "versionCode": 128,
- "versionName": "0.81.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.81.0.apk",
- "sha256": "e12e75cd194ddeafa7bd3ad59541e1bfc7e7773b00569420d59a5fab6ed71d4d",
- "notes": "Neu: Konferenz-Knopf auf der Startseite vor den Live-Spielen.",
- "sig": "MEYCIQCudh/2KmBez+F5HYFcMeRs6AqgJB1u3xNOfoCgy/RHrAIhANFpFPdwHp6DGKLMnbr+JxTT5RPRdob0pbZF04kO2u3n"
+ "versionCode": 129,
+ "versionName": "0.81.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.81.1.apk",
+ "sha256": "673c6f306a4a09e63e170c2a15dde8a497906314acc43cdadfe574b7b83ae983",
+ "notes": "Konferenz: DAZN 1 Bar HD / DAZN Bar 2 HD, EPG-Untertitel wird mitgelesen, keine Pressekonferenzen mehr.",
+ "sig": "MEUCIEk4lCuqzne5UYNVqHMvg24QxjwEDPUfjAGdN/89XG7+AiEA/GAdYx556n97lEhlEnvTfcEiDv1BLbwu4sGNpXnnXvA="
 }
