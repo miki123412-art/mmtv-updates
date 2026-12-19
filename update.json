@@ -1,8 +1,8 @@
 {
- "versionCode": 126,
- "versionName": "0.80.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.80.1.apk",
- "sha256": "3264a1723d7cb283782db6fb2d79c8415841900872beda01de3905cea931ffb2",
- "notes": "Genre-Fortschritt ganz lesbar, zurück aus Film bleibt in der Kategorie.",
- "sig": "MEUCIQClNml6Ybu6Wkztz53s59PfkZI+hDoJKQRgp3xWopnawwIgJOKLEkkubVdt0fIQoI/gDNyyNiSH6VskUiOz/KWf1m4="
+ "versionCode": 127,
+ "versionName": "0.80.2",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.80.2.apk",
+ "sha256": "3904bee6309dc513d913edc07fc43d633a51b84e7007baf7e90c22a0809ab7e6",
+ "notes": "Fußball: echter Live-Spielstand mit Minute (ESPN).",
+ "sig": "MEQCIBPr0GkmYRD8TuD1i7cS0uQMwpAsxc2siB9C9d9ZFsQTAiBG8JIyAAq3ZNwUEuhOjDBd26GGt95XSnxaLhSn3Wf+fw=="
 }
