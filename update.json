@@ -1,8 +1,8 @@
 {
- "versionCode": 143,
- "versionName": "0.86.2",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.86.2.apk",
- "sha256": "004a7ecbaea774c6bcc11766cf437bbc91f340d0ac111a6c0de256ea4014f24a",
- "notes": "Ton-/Bildstörung: Sender startet von selbst neu statt stehen zu bleiben.",
- "sig": "MEYCIQDmMomjp4XBQfrzViQ/YB0klFtv8xq7gBhdw3ahMOyl+gIhANH1ISCrgO6D52pKi4CfqnrKO+bUER2bMMaKIf3yl3Sp"
+ "versionCode": 144,
+ "versionName": "0.87.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.87.0.apk",
+ "sha256": "e11ce429f2c300735f111e2e82c894381f15ce6fd43d9476fb706f7edf29b04d",
+ "notes": "1./2. Liga: alle Bundesliga-Sender beim Spiel. Filmseite am Fernseher: Beschreibung ganz lesbar.",
+ "sig": "MEQCIAOpM50ne5qErKGHuFK4KJi+3ohfiLDEqCbwd/488aOVAiAXWzxw2hX4CZvBNJAgcr6HtYdU8Gu+7B6wllRtejHyhg=="
 }
