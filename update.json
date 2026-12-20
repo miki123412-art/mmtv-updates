@@ -1,8 +1,8 @@
 {
- "versionCode": 140,
- "versionName": "0.85.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.85.0.apk",
- "sha256": "83de0b29c9ac698df9644b6f0e97cc22d2967eacea80d5c960c93437f30d1ec3",
- "notes": "Fire TV: Menü-Taste (☰) öffnet im Player die Leiste oben. Handy: Technik-Anzeige verdeckt Zurück nicht mehr.",
- "sig": "MEUCIQCFF+kmeVKPpN9RCrpbdUp9fsD7uVpf1emXlAqIu57JmwIgUxWmKmBiqePxj6QV8sx7afsR0Mgu6WNPr2ZkuMls2Bg="
+ "versionCode": 141,
+ "versionName": "0.86.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.86.0.apk",
+ "sha256": "f4de3665d2dee8aed329778f9edbc16eb8d91134c0fe1154e679d3f3168950d6",
+ "notes": "Neu: Videos von der FRITZ!NAS auf Anfrage für einzelne Personen freigeben.",
+ "sig": "MEQCIGOlKYE5mKdtuZU+a2juwOuSaCZN1nSzoxt47GZIIuzLAiB78lP3vDCFuBqBLFLLvRD5h2uvykWQ/j/Rqx1HZiC04w=="
 }
