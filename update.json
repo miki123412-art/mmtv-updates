@@ -1,8 +1,8 @@
 {
- "versionCode": 144,
- "versionName": "0.87.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.87.0.apk",
- "sha256": "e11ce429f2c300735f111e2e82c894381f15ce6fd43d9476fb706f7edf29b04d",
- "notes": "1./2. Liga: alle Bundesliga-Sender beim Spiel. Filmseite am Fernseher: Beschreibung ganz lesbar.",
- "sig": "MEQCIAOpM50ne5qErKGHuFK4KJi+3ohfiLDEqCbwd/488aOVAiAXWzxw2hX4CZvBNJAgcr6HtYdU8Gu+7B6wllRtejHyhg=="
+ "versionCode": 145,
+ "versionName": "0.87.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.87.1.apk",
+ "sha256": "197c93e1be06f38ae111a93ef50f2ea2bf4b273560ae8b22e44edaa8bc51ec88",
+ "notes": "1./2. Liga: Sender mit den Teams im Namen stehen beim Spiel oben.",
+ "sig": "MEUCIQCBwkllVWdhd3twxDXehDT/GwoZSoQRzUx6+kmey6sh+gIgFuVYL0KAQ6IAcFSgXBMnbVCToGoYPCrbw4zdOoVk+Q0="
 }
