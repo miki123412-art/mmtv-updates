@@ -1,8 +1,8 @@
 {
- "versionCode": 139,
- "versionName": "0.84.2",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.84.2.apk",
- "sha256": "9eee7593972c32d94360e32cd84e9f5ca8486eb61d25cec0e9f10dee5c33a33c",
- "notes": "Ersteinrichtung beginnt jetzt oben beim Code-Empfang.",
- "sig": "MEQCIDnMK/JfvLWwk/sV5xWT3O0n6nuVATCfVpFb4Z8ltBtHAiAODEAis7LcQu9Sw0zKuWdr7oDMih3pomDMCiGNx+nFsg=="
+ "versionCode": 140,
+ "versionName": "0.85.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.85.0.apk",
+ "sha256": "83de0b29c9ac698df9644b6f0e97cc22d2967eacea80d5c960c93437f30d1ec3",
+ "notes": "Fire TV: Menü-Taste (☰) öffnet im Player die Leiste oben. Handy: Technik-Anzeige verdeckt Zurück nicht mehr.",
+ "sig": "MEUCIQCFF+kmeVKPpN9RCrpbdUp9fsD7uVpf1emXlAqIu57JmwIgUxWmKmBiqePxj6QV8sx7afsR0Mgu6WNPr2ZkuMls2Bg="
 }
