@@ -1,8 +1,8 @@
 {
- "versionCode": 141,
- "versionName": "0.86.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.86.0.apk",
- "sha256": "f4de3665d2dee8aed329778f9edbc16eb8d91134c0fe1154e679d3f3168950d6",
- "notes": "Neu: Videos von der FRITZ!NAS auf Anfrage für einzelne Personen freigeben.",
- "sig": "MEQCIGOlKYE5mKdtuZU+a2juwOuSaCZN1nSzoxt47GZIIuzLAiB78lP3vDCFuBqBLFLLvRD5h2uvykWQ/j/Rqx1HZiC04w=="
+ "versionCode": 142,
+ "versionName": "0.86.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.86.1.apk",
+ "sha256": "9de026d6aa7b5c45192cdd6c49fd1f5fd70229da03c7056d1cfe3b81f7a1915e",
+ "notes": "Video-Freigabe: Fehler „keinen Link geliefert“ behoben.",
+ "sig": "MEUCIAExQmfpgPsABtA8iEBcTC/MY2BudUBMWbC++BRuk766AiEA4jWezJmkN1rWinrJBK8bNNFsH5BJ3WcLJxcVIzCQmPc="
 }
