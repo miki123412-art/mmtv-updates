@@ -1,8 +1,8 @@
 {
- "versionCode": 133,
- "versionName": "0.83.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.83.1.apk",
- "sha256": "7210e226d744cc06de65def2cd1f5571353adb69026dc2a2fac19905e181bd4a",
- "notes": "NFL, NHL und NBA: Sender nur aus dem USA-Paket, Suche auch über Sendernamen.",
- "sig": "MEQCIEmlTRm60APV+OoCU5SOGV0AdV36qkg1U2s2iRIK645BAiBCPxh9uxfQkn4v0x76uf2Gg8r3Q7P2v/KEFddgOjuKjw=="
+ "versionCode": 134,
+ "versionName": "0.83.2",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.83.2.apk",
+ "sha256": "c6587e73b976d6bf0776a9efb378b193c93f82cf48af637898fe898e5f5dccd7",
+ "notes": "NFL, NHL und NBA: wieder mit deutschen Sendern (Sky, RTL/NITRO, ProSieben MAXX, Prime).",
+ "sig": "MEUCIQCZGxeutj0AlNXNKwo5jbe2bL35irixM2bC26+WQ3c6vgIgUHG3H240AaRdoSzGl9snTKbVn/PUg2mltd4u8hUrBks="
 }
