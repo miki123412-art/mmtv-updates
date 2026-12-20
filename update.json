@@ -1,8 +1,8 @@
 {
- "versionCode": 142,
- "versionName": "0.86.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.86.1.apk",
- "sha256": "9de026d6aa7b5c45192cdd6c49fd1f5fd70229da03c7056d1cfe3b81f7a1915e",
- "notes": "Video-Freigabe: Fehler „keinen Link geliefert“ behoben.",
- "sig": "MEUCIAExQmfpgPsABtA8iEBcTC/MY2BudUBMWbC++BRuk766AiEA4jWezJmkN1rWinrJBK8bNNFsH5BJ3WcLJxcVIzCQmPc="
+ "versionCode": 143,
+ "versionName": "0.86.2",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.86.2.apk",
+ "sha256": "004a7ecbaea774c6bcc11766cf437bbc91f340d0ac111a6c0de256ea4014f24a",
+ "notes": "Ton-/Bildstörung: Sender startet von selbst neu statt stehen zu bleiben.",
+ "sig": "MEYCIQDmMomjp4XBQfrzViQ/YB0klFtv8xq7gBhdw3ahMOyl+gIhANH1ISCrgO6D52pKi4CfqnrKO+bUER2bMMaKIf3yl3Sp"
 }
