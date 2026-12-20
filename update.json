@@ -1,8 +1,8 @@
 {
- "versionCode": 132,
- "versionName": "0.83.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.83.0.apk",
- "sha256": "59c3adad5dad161c2720f9a933af98b72fdcbf758568457690a4d5b27c67ca50",
- "notes": "NFL, NHL und NBA im Sport, Kindersicherung mit PIN, externer Player (VLC) und Decoder-Wahl.",
- "sig": "MEUCIARb8oQmmpcGCnkLoB9Tos8pgEz+VMkl3RW9RFFUVPnGAiEA9sVtwBt8OaxwFLaXqQx53WmdEZAwVStOwqSezRHnY4k="
+ "versionCode": 133,
+ "versionName": "0.83.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.83.1.apk",
+ "sha256": "7210e226d744cc06de65def2cd1f5571353adb69026dc2a2fac19905e181bd4a",
+ "notes": "NFL, NHL und NBA: Sender nur aus dem USA-Paket, Suche auch über Sendernamen.",
+ "sig": "MEQCIEmlTRm60APV+OoCU5SOGV0AdV36qkg1U2s2iRIK645BAiBCPxh9uxfQkn4v0x76uf2Gg8r3Q7P2v/KEFddgOjuKjw=="
 }
