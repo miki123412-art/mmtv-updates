@@ -1,8 +1,8 @@
 {
- "versionCode": 146,
- "versionName": "0.87.2",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.87.2.apk",
- "sha256": "5444efa4a88f36bd46f59e736238ed36196425ce4c83f3ab94fc24f1299c9bef",
- "notes": "1. Liga am Sonntag: nur noch die DAZN 1 Bar-Sender.",
- "sig": "MEYCIQDk2qjk8Npf2ZrL6/R0katpMjahAJDwx7d9FW6lny4gTQIhAKYWntqa4zahT8xPJRNCPDTgbUKD53UyRC9vBcUcdsth"
+ "versionCode": 147,
+ "versionName": "0.88.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.88.0.apk",
+ "sha256": "ec8d7cbb9e1a215e558a5762dcff9c61128630591480526c2579d8c5ab00fa39",
+ "notes": "Neu: Dolby an Soundbar weitergeben (Einstellungen → Audio).",
+ "sig": "MEUCIQCkCBuV+PeMrEYtgYmjCJ1l6a7n7AmsWE2ssjMU7gfSIwIgXW/b3rBpGK2ZU5+R1CzfzcRjRVlLn0OaSjzeY//E08I="
 }
