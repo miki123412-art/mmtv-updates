@@ -1,8 +1,8 @@
 {
- "versionCode": 137,
- "versionName": "0.84.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.84.0.apk",
- "sha256": "91f756bb71eaebb1d2706ed19e3e18e4e1e73aef48ab204f782510e1e0c1952e",
- "notes": "Sicherung und Aufnahme direkt auf dem Gerät (auch Fire TV), mit Speicherprüfung.",
- "sig": "MEQCIDp9vtihri+Z+TfEh1/Qqb/+ZVAWRgH6SrtJ2HYcJg3sAiB1KfgzmkZUbfUI4dp1N9fpUjtaqaPyg6jp2d66fXAIYw=="
+ "versionCode": 138,
+ "versionName": "0.84.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.84.1.apk",
+ "sha256": "8059dd20ce3013aec77570a1294dd89cdc343a3f939a7c2f197cffa91724af61",
+ "notes": "Aufnehmen: Rückmeldung überall sichtbar, REC-Anzeige im Player, Benachrichtigung am Handy.",
+ "sig": "MEUCIQC7G1vMjhjP16g6wMW4na+f5B+BHzZ0kLXzBqwLvsQB6AIgM6wCb09YurW/hapu6TxtbrrUy38UfjYj2ilioAZqCbI="
 }
