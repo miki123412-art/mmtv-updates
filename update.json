@@ -1,8 +1,8 @@
 {
- "versionCode": 135,
- "versionName": "0.83.3",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.83.3.apk",
- "sha256": "dea939b5353704a38173922c5beb0b603e08078e3ac4288e8c3afd6d20e4999c",
- "notes": "Sport: beendete Spiele verschwinden sofort, US-Spielstände bis zum Ende aktuell; NFL/NHL/NBA auch mit deutschen Sendern.",
- "sig": "MEYCIQCCkIJ8UO7Q8KyLUht32HTzulciQ2hbvJWD/YYZVyKOdQIhAM550RVz0/AB7nhkkDEJdZ49oIRjH8gwkSjpJ/A1CXS4"
+ "versionCode": 136,
+ "versionName": "0.83.4",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.83.4.apk",
+ "sha256": "bee9d23926063407952eb821f252e1c758e4f287a8aa1105bcd8755c917c6b72",
+ "notes": "2. Liga: Konferenz-Knopf mit den Sky-Bundesliga-Sendern.",
+ "sig": "MEUCIQCdOfAHYnRQvs/KZ9JNVB+pvlJiQ55XqFbjtCS2xtzdfQIgFxp5k1RPTET4OjnBJdZEr6txtMFVaxoIEGv4qImfPwY="
 }
