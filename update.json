@@ -1,8 +1,8 @@
 {
- "versionCode": 138,
- "versionName": "0.84.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.84.1.apk",
- "sha256": "8059dd20ce3013aec77570a1294dd89cdc343a3f939a7c2f197cffa91724af61",
- "notes": "Aufnehmen: Rückmeldung überall sichtbar, REC-Anzeige im Player, Benachrichtigung am Handy.",
- "sig": "MEUCIQC7G1vMjhjP16g6wMW4na+f5B+BHzZ0kLXzBqwLvsQB6AIgM6wCb09YurW/hapu6TxtbrrUy38UfjYj2ilioAZqCbI="
+ "versionCode": 139,
+ "versionName": "0.84.2",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.84.2.apk",
+ "sha256": "9eee7593972c32d94360e32cd84e9f5ca8486eb61d25cec0e9f10dee5c33a33c",
+ "notes": "Ersteinrichtung beginnt jetzt oben beim Code-Empfang.",
+ "sig": "MEQCIDnMK/JfvLWwk/sV5xWT3O0n6nuVATCfVpFb4Z8ltBtHAiAODEAis7LcQu9Sw0zKuWdr7oDMih3pomDMCiGNx+nFsg=="
 }
