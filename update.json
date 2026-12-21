@@ -1,8 +1,8 @@
 {
- "versionCode": 147,
- "versionName": "0.88.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.88.0.apk",
- "sha256": "ec8d7cbb9e1a215e558a5762dcff9c61128630591480526c2579d8c5ab00fa39",
- "notes": "Neu: Dolby an Soundbar weitergeben (Einstellungen → Audio).",
- "sig": "MEUCIQCkCBuV+PeMrEYtgYmjCJ1l6a7n7AmsWE2ssjMU7gfSIwIgXW/b3rBpGK2ZU5+R1CzfzcRjRVlLn0OaSjzeY//E08I="
+ "versionCode": 148,
+ "versionName": "0.88.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.88.1.apk",
+ "sha256": "9ecd64b093e3d62d154720154f8b0c52087c8714667114904a5c1dbf07703ca5",
+ "notes": "Features-Liste überarbeitet.",
+ "sig": "MEQCIDWv2k3Fpm5fbudBu8dOT4yb73Txj1U6yrytKvwKZZaRAiBY5RQocgsNYrSKJ4SMhJtPq5S7gH5t1aRw3HBxgNXyOg=="
 }
