@@ -1,8 +1,8 @@
 {
- "versionCode": 148,
- "versionName": "0.88.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.88.1.apk",
- "sha256": "9ecd64b093e3d62d154720154f8b0c52087c8714667114904a5c1dbf07703ca5",
- "notes": "Features-Liste überarbeitet.",
- "sig": "MEQCIDWv2k3Fpm5fbudBu8dOT4yb73Txj1U6yrytKvwKZZaRAiBY5RQocgsNYrSKJ4SMhJtPq5S7gH5t1aRw3HBxgNXyOg=="
+ "versionCode": 149,
+ "versionName": "0.88.2",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.88.2.apk",
+ "sha256": "11f2a30ef346d726e859265e73668907d164948eca6d7aa3f58a90009d42fcf7",
+ "notes": "DAZN 1 Bar und DAZN Bar 2 haben jetzt EPG.",
+ "sig": "MEYCIQCPOm7YnE7vzwxSQcNCArgbDcC3QYoOqEUVBkbSVfp1nQIhAIlM9E0nw8LmznKk0N7iz+tMXegYLssvOXB6mXVaCYio"
 }
