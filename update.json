@@ -1,8 +1,8 @@
 {
- "versionCode": 159,
- "versionName": "0.93.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.93.0.apk",
- "sha256": "b16375032cd2423e8839436c0827afb23fb183dbc7aaefd220a94a558096aef2",
- "notes": "Neu: ARD & ZDF Mediathek mit Suche",
- "sig": "MEYCIQCO1nbbM+/OPCu4fnKlfk96KraGGLMl6of8eI6yxuFQpwIhAJ83IeFP60XekHv9m7q8IIgVBQ5Z7JkzpJnMnFhX4GqT"
+ "versionCode": 161,
+ "versionName": "0.94.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.94.0.apk",
+ "sha256": "803f84e97dd5a719b701e233c64d97b658327f973581fc1d10998a4af3206b1a",
+ "notes": "Mediathek mit Bildern und Rubriken, Treffer in der Suche",
+ "sig": "MEQCIEfL7hZr+nQXZ0O2Vh+mF3/6UgkxVUTrvWUgxuaVpoWTAiAyzr5prkz91j/lKiCs/dRV7p+AEl+IImpF89oDeRx0Vg=="
 }
