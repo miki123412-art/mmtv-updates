@@ -1,8 +1,8 @@
 {
- "versionCode": 154,
- "versionName": "0.90.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.90.0.apk",
- "sha256": "82ffc85998153bca0be59dcedff26715185e56169233a553af966f70d3422030",
- "notes": "Adult als eigene Gruppe, Sonstige bleibt aus, deutlichere Auswahl, Bewertung auf mehr Postern",
- "sig": "MEUCIB0rNYVnjur+RlkEInMv0RYnZxeY/VFtgkcSBxfVWNAFAiEAp22i+YHkdued+LxjJ6fF177Tic8MZjV5dld51K2cyfU="
+ "versionCode": 155,
+ "versionName": "0.91.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.91.0.apk",
+ "sha256": "8eb2a615636e244c03331375b07113918ec51e88b39d123aaf45097588f83fb3",
+ "notes": "Neue Menü-Reihenfolge und Menüpunkt Favoriten",
+ "sig": "MEYCIQCel0YC1jEE1dlRKzq5VMfselZ6NmIZlps6IK/fg/epVwIhAPcRLv3gFKGud3cXETPhAbph2MWyhYNwbyw1crBE8qpN"
 }
