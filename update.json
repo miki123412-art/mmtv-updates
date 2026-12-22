@@ -1,8 +1,8 @@
 {
- "versionCode": 153,
- "versionName": "0.89.2",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.89.2.apk",
- "sha256": "9a583b32158970f5ded25b32ef0e1fa0b2e2529860de36ffa15eae266f8a091b",
- "notes": "Stalker-Lines zeigen jetzt das Ablaufdatum.",
- "sig": "MEQCIDTeJxxq1mM9/QCrW49QJ3ng8niFAb/jQcX+IOIDVepLAiAG2f0tJ00o1hX3rKPa9u5VlDZkAyg/4s9KmJkF8HXbDQ=="
+ "versionCode": 154,
+ "versionName": "0.90.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.90.0.apk",
+ "sha256": "82ffc85998153bca0be59dcedff26715185e56169233a553af966f70d3422030",
+ "notes": "Adult als eigene Gruppe, Sonstige bleibt aus, deutlichere Auswahl, Bewertung auf mehr Postern",
+ "sig": "MEUCIB0rNYVnjur+RlkEInMv0RYnZxeY/VFtgkcSBxfVWNAFAiEAp22i+YHkdued+LxjJ6fF177Tic8MZjV5dld51K2cyfU="
 }
