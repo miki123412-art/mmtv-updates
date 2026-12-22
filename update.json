@@ -1,8 +1,8 @@
 {
- "versionCode": 150,
- "versionName": "0.88.3",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.88.3.apk",
- "sha256": "cfe2a6d501b413e1759b194c0cf656fe342bd7a3c84a8888eb94839179775f95",
- "notes": "Player im Inneren aufgeräumt, keine Änderung für dich.",
- "sig": "MEUCIQDMfx34YAvY2wL/KN8UL3nIkbMD/aJkas059pQWn+P6WAIgK84ba+ZLiGNqJIunloUSeFALg+s17K28sDtzhxk2myw="
+ "versionCode": 151,
+ "versionName": "0.89.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.89.0.apk",
+ "sha256": "9aa278961c33851c9ea46224010b473fa02987656ee0b508d34f71833bd1e6e9",
+ "notes": "Neu: Kategorie suchen über „Alle“ in der Seitenleiste.",
+ "sig": "MEQCIGR3zUJwdZMiKuHpECOrxYbJtgVg5AH0iZMVL330kTDnAiBe9y6L7KgrhxLy35T4+MBBmoLk4uMyD1fbVumngtkqkA=="
 }
