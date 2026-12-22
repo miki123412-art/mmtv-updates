@@ -1,8 +1,8 @@
 {
- "versionCode": 161,
- "versionName": "0.94.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.94.0.apk",
- "sha256": "803f84e97dd5a719b701e233c64d97b658327f973581fc1d10998a4af3206b1a",
- "notes": "Mediathek mit Bildern und Rubriken, Treffer in der Suche",
- "sig": "MEQCIEfL7hZr+nQXZ0O2Vh+mF3/6UgkxVUTrvWUgxuaVpoWTAiAyzr5prkz91j/lKiCs/dRV7p+AEl+IImpF89oDeRx0Vg=="
+ "versionCode": 162,
+ "versionName": "0.94.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.94.1.apk",
+ "sha256": "b01b09557f89ac7eef5da5b9804f19408e0f5adabb81bc0c2cefbbadb29793db",
+ "notes": "Klare Fehlermeldungen, Filme, Serien und EPG erholen sich nach Störungen schneller",
+ "sig": "MEUCIQCDzBDvu3uEVFt5qkLMW7CG7NKkLn7w54AnbMC1CbNWeQIgGN9/fBMr4w1dq5G6xbEMSfV+VengkdRiNGRt86EgUhQ="
 }
