@@ -1,8 +1,8 @@
 {
- "versionCode": 158,
- "versionName": "0.92.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.92.0.apk",
- "sha256": "822e42f1c576766dcd2a03834d24fde8b87d4cec581a8327a6a2d7051d8f059b",
- "notes": "Favoriten: Umschalten nur in der Favoritenliste, laufende Sendung, Alle anzeigen",
- "sig": "MEYCIQDxW3uRMXZOCWjs7HRrv45cgKqfOF9PwQR8laT7EGH/QgIhAJCGYlLvxJ40TPnlA/FlGRN85iyD+lB9FcY1K+GS94GS"
+ "versionCode": 159,
+ "versionName": "0.93.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.93.0.apk",
+ "sha256": "b16375032cd2423e8839436c0827afb23fb183dbc7aaefd220a94a558096aef2",
+ "notes": "Neu: ARD & ZDF Mediathek mit Suche",
+ "sig": "MEYCIQCO1nbbM+/OPCu4fnKlfk96KraGGLMl6of8eI6yxuFQpwIhAJ83IeFP60XekHv9m7q8IIgVBQ5Z7JkzpJnMnFhX4GqT"
 }
