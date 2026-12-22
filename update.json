@@ -1,8 +1,8 @@
 {
- "versionCode": 151,
- "versionName": "0.89.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.89.0.apk",
- "sha256": "9aa278961c33851c9ea46224010b473fa02987656ee0b508d34f71833bd1e6e9",
- "notes": "Neu: Kategorie suchen über „Alle“ in der Seitenleiste.",
- "sig": "MEQCIGR3zUJwdZMiKuHpECOrxYbJtgVg5AH0iZMVL330kTDnAiBe9y6L7KgrhxLy35T4+MBBmoLk4uMyD1fbVumngtkqkA=="
+ "versionCode": 152,
+ "versionName": "0.89.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.89.1.apk",
+ "sha256": "167e939027d5e02475cff1a158c30b29bf01d6434ef81834fad24fddc49ed7f6",
+ "notes": "Suche über „Alle“ findet jetzt Sender, Filme und Serien.",
+ "sig": "MEUCIQCazBlmXd1wxIGlRnnGiQlxukYlhhltAndyuXmLVsVxFAIgXyrxnniUcNbUTTUqPNzthseoS9F3JeJWWcwKJGbw53I="
 }
