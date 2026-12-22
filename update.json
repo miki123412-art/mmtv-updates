@@ -1,8 +1,8 @@
 {
- "versionCode": 156,
- "versionName": "0.91.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.91.1.apk",
- "sha256": "fe37e99fe01c9351287f96c90f0cd17cc46d6533b7caa3ed1cd93bce4c45d04b",
- "notes": "Favoriten unterteilt in Live TV, Filme und Serien",
- "sig": "MEYCIQDXJSPhhHgBJadH4TGCiADEuWnBeWttpvFW2QUE6M+uNgIhAM9nXynLRRiP6pKMi30qwWtUSIwI0DgbzFPbrkMAv0/1"
+ "versionCode": 157,
+ "versionName": "0.91.2",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.91.2.apk",
+ "sha256": "7b5a1d2e93958eb9aa735066a37fd326bbe48b552b0f897f5f7d72bc59087193",
+ "notes": "Startseite: Favoriten getrennt nach Live TV, Filme und Serien",
+ "sig": "MEUCID1TlW1fzQapBr/JFuYp2vYa6WykoC/EGvxYoVN1S8PrAiEAocNvp7qowlc7VDef2pQfz1jBOWkBPuhhv0+xFG7x8aI="
 }
