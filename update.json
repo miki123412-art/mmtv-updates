@@ -1,8 +1,8 @@
 {
- "versionCode": 162,
- "versionName": "0.94.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.94.1.apk",
- "sha256": "b01b09557f89ac7eef5da5b9804f19408e0f5adabb81bc0c2cefbbadb29793db",
- "notes": "Klare Fehlermeldungen, Filme, Serien und EPG erholen sich nach Störungen schneller",
- "sig": "MEUCIQCDzBDvu3uEVFt5qkLMW7CG7NKkLn7w54AnbMC1CbNWeQIgGN9/fBMr4w1dq5G6xbEMSfV+VengkdRiNGRt86EgUhQ="
+ "versionCode": 163,
+ "versionName": "0.95.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.95.0.apk",
+ "sha256": "6959b7e20d9e0fb3345d6fb0feb4cc083aef56d2e6347afe29108f8dcb346b29",
+ "notes": "Mediathek mit Favoriten und Sortierung, 97 freie Sender mit mmTV Frei, stabilerer Player",
+ "sig": "MEUCIBpFMsjKwSCcY9pxpPEClLw24r3M9RkpjZaKAeCqwf4NAiEAx8o7wnJjbBM7akqxN8TjiXwuMtcH6odhZpQ7zfLijBU="
 }
