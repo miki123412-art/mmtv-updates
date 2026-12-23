@@ -1,0 +1,197 @@
+#EXTM3U
+#MMTV-FREI:1
+#EXTINF:-1 tvg-id="DasErste.de" tvg-logo="https://images.open-epg.com/x250.png" group-title="Öffentlich-rechtlich",Das Erste
+https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="ZDF.de" tvg-logo="https://images.open-epg.com/x446.png" group-title="Öffentlich-rechtlich",ZDF
+https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8
+#EXTINF:-1 tvg-id="ZDFneo.de" tvg-logo="https://images.open-epg.com/x333.png" group-title="Öffentlich-rechtlich",ZDFneo
+https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8
+#EXTINF:-1 tvg-id="ZDFinfo.de" tvg-logo="https://images.open-epg.com/x332.png" group-title="Öffentlich-rechtlich",ZDFinfo
+https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8
+#EXTINF:-1 tvg-id="3sat.de" tvg-logo="https://images.open-epg.com/x238.png" group-title="Öffentlich-rechtlich",3sat
+https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8
+#EXTINF:-1 tvg-id="phoenix.de" tvg-logo="https://images.open-epg.com/8010.png" group-title="Öffentlich-rechtlich",phoenix
+https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
+#EXTINF:-1 tvg-id="ARTE.de" tvg-logo="https://images.open-epg.com/x239.png" group-title="Öffentlich-rechtlich",ARTE
+https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
+#EXTINF:-1 tvg-id="ONE.de" tvg-logo="https://images.open-epg.com/8006.png" group-title="Öffentlich-rechtlich",ONE
+https://mcdn-one.ard.de/ardone/hls/master.m3u8
+#EXTINF:-1 tvg-id="ARDalpha.de" tvg-logo="https://images.open-epg.com/x240.png" group-title="Öffentlich-rechtlich",ARD-alpha
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="KiKA.de" tvg-logo="https://images.open-epg.com/7959.png" group-title="Öffentlich-rechtlich",KiKA
+https://kika-live.ard-mcdn.de/kika/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="BRFernsehenSued.de" tvg-logo="https://images.open-epg.com/7905.png" group-title="Dritte & Regional",BR Fernsehen Süd
+https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="BRFernsehenNord.de" tvg-logo="https://images.open-epg.com/7904.png" group-title="Dritte & Regional",BR Fernsehen Nord
+https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="hrfernsehen.de" tvg-logo="https://images.open-epg.com/7948.png" group-title="Dritte & Regional",hr-fernsehen
+https://hr-live.ard-mcdn.de/hr/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="MDRSachsen.de" tvg-logo="https://images.open-epg.com/7973.png" group-title="Dritte & Regional",MDR Sachsen
+https://mdr-live.ard-mcdn.de/mdr/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="MDRSachsenAnhalt.de" tvg-logo="https://images.open-epg.com/7974.png" group-title="Dritte & Regional",MDR Sachsen-Anhalt
+https://mdr-live.ard-mcdn.de/mdr/sa/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="MDRThueringen.de" tvg-logo="https://images.open-epg.com/7975.png" group-title="Dritte & Regional",MDR Thüringen
+https://mdr-live.ard-mcdn.de/mdr/th/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="NDRNiedersachsen.de" tvg-logo="https://images.open-epg.com/7987.png" group-title="Dritte & Regional",NDR Niedersachsen
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
+#EXTINF:-1 tvg-id="NDRHamburg.de" tvg-logo="https://images.open-epg.com/7985.png" group-title="Dritte & Regional",NDR Hamburg
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8
+#EXTINF:-1 tvg-id="NDRMecklenburgVorpommern.de" tvg-logo="https://images.open-epg.com/7986.png" group-title="Dritte & Regional",NDR Mecklenburg-Vorpommern
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8
+#EXTINF:-1 tvg-id="NDRSchleswigHolstein.de" tvg-logo="https://images.open-epg.com/7988.png" group-title="Dritte & Regional",NDR Schleswig-Holstein
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
+#EXTINF:-1 tvg-id="RadioBremenFernsehen.de" tvg-logo="https://images.open-epg.com/8016.png" group-title="Dritte & Regional",Radio Bremen TV
+https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
+#EXTINF:-1 tvg-id="RbbBerlin.de" tvg-logo="https://images.open-epg.com/8020.png" group-title="Dritte & Regional",rbb Berlin
+https://rbb-live.ard-mcdn.de/rbb/berlin/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="RbbBrandenburg.de" tvg-logo="https://images.open-epg.com/8021.png" group-title="Dritte & Regional",rbb Brandenburg
+https://rbb-live.ard-mcdn.de/rbb/brandenburg/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="SRFernsehen.de" tvg-logo="https://images.open-epg.com/8105.png" group-title="Dritte & Regional",SR Fernsehen
+https://sr-live.ard-mcdn.de/sr/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="SWRBW.de" tvg-logo="https://images.open-epg.com/8112.png" group-title="Dritte & Regional",SWR Baden-Württemberg
+https://mcdn.swr.de/swr/swrbwd/master.m3u8
+#EXTINF:-1 tvg-id="SWRRLP.de" tvg-logo="https://images.open-epg.com/8113.png" group-title="Dritte & Regional",SWR Rheinland-Pfalz
+https://mcdn.swr.de/swr/swrrpd/master.m3u8
+#EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-logo="https://images.open-epg.com/8156.png" group-title="Dritte & Regional",WDR Fernsehen
+https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="WDRAachen.de" tvg-logo="https://images.open-epg.com/18941340.png" group-title="Dritte & Regional",WDR Aachen
+https://wdr-live.ard-mcdn.de/wdr/aachen/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="WDRBielefeld.de" tvg-logo="https://images.open-epg.com/18941341.png" group-title="Dritte & Regional",WDR Bielefeld
+https://wdr-live.ard-mcdn.de/wdr/bielefeld/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="WDRBonn.de" tvg-logo="https://images.open-epg.com/18941342.png" group-title="Dritte & Regional",WDR Bonn
+https://wdr-live.ard-mcdn.de/wdr/bonn/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="WDRDortmund.de" tvg-logo="https://images.open-epg.com/18941343.png" group-title="Dritte & Regional",WDR Dortmund
+https://wdr-live.ard-mcdn.de/wdr/dortmund/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="WDRDuisburg.de" tvg-logo="https://images.open-epg.com/18941344.png" group-title="Dritte & Regional",WDR Duisburg
+https://wdr-live.ard-mcdn.de/wdr/duisburg/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="WDRDuesseldorf.de" tvg-logo="https://images.open-epg.com/8154.png" group-title="Dritte & Regional",WDR Düsseldorf
+https://wdr-live.ard-mcdn.de/wdr/duesseldorf/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="WDREssen.de" tvg-logo="https://images.open-epg.com/8155.png" group-title="Dritte & Regional",WDR Essen
+https://wdr-live.ard-mcdn.de/wdr/essen/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="WDRMuenster.de" tvg-logo="https://images.open-epg.com/18941348.png" group-title="Dritte & Regional",WDR Münsterland
+https://wdr-live.ard-mcdn.de/wdr/muensterland/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="WDRSiegen.de" tvg-logo="https://images.open-epg.com/8158.png" group-title="Dritte & Regional",WDR Siegen
+https://wdr-live.ard-mcdn.de/wdr/siegen/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="WDRWuppertal.de" tvg-logo="https://images.open-epg.com/8159.png" group-title="Dritte & Regional",WDR Wuppertal
+https://wdr-live.ard-mcdn.de/wdr/wuppertal/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="AllgaeuTV.de" tvg-logo="https://images.open-epg.com/7881.png" group-title="Lokal-TV",Allgäu TV
+https://stream01.welocal.stream/stream/fhd-allgaeutv_25679/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="altenburgtv.de" tvg-logo="https://images.open-epg.com/7882.png" group-title="Lokal-TV",Altenburg TV
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/132661/132661_264_live.m3u8
+#EXTINF:-1 tvg-id="augsburgtv.de" tvg-logo="https://images.open-epg.com/7878.png" group-title="Lokal-TV",Augsburg TV
+https://stream02.welocal.stream/stream/fhd-augsburgtv_104951/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="BadenTV.de" tvg-logo="https://images.open-epg.com/7894.png" group-title="Lokal-TV",Baden TV
+https://stream04.welocal.stream/stream/fhd-badentv_231351/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="SachsenFernsehenChemnitz.de" tvg-logo="https://images.open-epg.com/7909.png" group-title="Lokal-TV",Chemnitz Fernsehen
+https://chemnitz.iptv-playoutcenter.de/chemnitz/chemnitzfernsehen.stream_1/playlist.m3u8
+#EXTINF:-1 tvg-id="SachsenFernsehenDresden.de" tvg-logo="https://images.open-epg.com/7923.png" group-title="Lokal-TV",Dresden Fernsehen
+https://dresden.iptv-playoutcenter.de/dresden/dresdenfernsehen.stream_1/playlist.m3u8
+#EXTINF:-1 tvg-id="SachsenFernsehenLeipzig.de" tvg-logo="https://images.open-epg.com/7964.png" group-title="Lokal-TV",Leipzig Fernsehen
+https://leipzig.iptv-playoutcenter.de/leipzig/leipzigfernsehen.stream_1/playlist.m3u8
+#EXTINF:-1 tvg-id="SACHSENeins.de" tvg-logo="https://images.open-epg.com/16465679.png" group-title="Lokal-TV",Sachsen Eins
+https://sachsen1.iptv-playoutcenter.de/sachsen1/sachsen1.stream_1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6FHl9B1.png" group-title="Lokal-TV",Erz-TV Stollberg
+https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/19iKLvf.png" group-title="Lokal-TV",Filstalwelle
+https://h055.video-stream-hosting.de/filstalwelle-live/_definst_/mp4:livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="FrankenFernsehen.de" tvg-logo="https://images.open-epg.com/7939.png" group-title="Lokal-TV",Franken Fernsehen
+https://stream03.welocal.stream/stream/fhd-frankenfernsehen_199261/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="MDF1Fernsehen.de" tvg-logo="https://images.open-epg.com/7972.png" group-title="Lokal-TV",MDF.1
+https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:mdf1_high/playlist.m3u8
+#EXTINF:-1 tvg-id="muenchentv.de" tvg-logo="https://images.open-epg.com/7981.png" group-title="Lokal-TV",München TV
+https://stream02.welocal.stream/stream/fhd-muenchentv_646215/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9uaMgTk.png" group-title="Lokal-TV",Niederbayern TV
+https://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/index.m3u8
+#EXTINF:-1 tvg-id="NiederbayernTVDeggendorfStraubing.de" tvg-logo="https://images.open-epg.com/7992.png" group-title="Lokal-TV",Niederbayern TV Deggendorf
+https://stream03.welocal.stream/stream/fhd-nbydeggendorf_99148/ngrp:stream_all/index.m3u8
+#EXTINF:-1 tvg-id="NiederbayernTVLandshut.de" tvg-logo="https://images.open-epg.com/7993.png" group-title="Lokal-TV",Niederbayern TV Landshut
+https://stream03.welocal.stream/stream/fhd-nbylandshut_75262/ngrp:stream_all/index.m3u8
+#EXTINF:-1 tvg-id="NiederbayernTVPassau.de" tvg-logo="https://images.open-epg.com/7994.png" group-title="Lokal-TV",Niederbayern TV Passau
+https://stream03.welocal.stream/stream/fhd-nbypassau_49171/ngrp:stream_all/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/941nrGb.png" group-title="Lokal-TV",noa4 Norderstedt
+https://hls1.wtnet.de/noa4/apple/wifi.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7A2LRKI.png" group-title="Lokal-TV",noa4 Hamburg
+https://hls1.wtnet.de/noa4hh/apple/wifi.m3u8
+#EXTINF:-1 tvg-logo="https://mvstream.nordtv24.eu/wp-content/uploads/2026/03/cropped-Unbenannt-1.jpeg" group-title="Lokal-TV",NordTV24
+https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.open-epg.com/7996.png" group-title="Lokal-TV",NRWision
+https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="OberpfalzTV.de" tvg-logo="https://images.open-epg.com/7998.png" group-title="Lokal-TV",Oberpfalz TV
+https://stream04.welocal.stream/stream/fhd-otv_496277/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3yamOmw.png" group-title="Lokal-TV",PUNKTum Fernsehen
+https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:punktum_high/playlist.m3u8
+#EXTINF:-1 group-title="Lokal-TV",Radio Weser TV
+https://h057.video-stream-hosting.de/radiowesertv-live/_definst_/mp4:livestreamTV/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zRg2BEa.png" group-title="Lokal-TV",RAN1
+https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:ran1_high/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/A0UKdix.png" group-title="Lokal-TV",RBW
+https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:rbw_high/playlist.m3u8
+#EXTINF:-1 tvg-id="RFO.de" tvg-logo="https://images.open-epg.com/8026.png" group-title="Lokal-TV",RFO
+https://stream01.welocal.stream/stream/fhd-rfo_66876/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OodehFV.png" group-title="Lokal-TV",Saarland Fernsehen 1
+https://saarland1.iptv-playoutcenter.de/saarland1/saarland1.stream_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Yv7j4ia.png" group-title="Lokal-TV",Saarland Fernsehen 2
+https://saarland2.iptv-playoutcenter.de/saarland2/saarland2.stream_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3TgBg9v.jpg" group-title="Lokal-TV",Seenluft24
+https://h056.video-stream-hosting.de/easycast7-live/_definst_/mp4:livestreamhd20/playlist.m3u8?ref=
+#EXTINF:-1 tvg-id="SRF.de" tvg-logo="https://images.open-epg.com/8106.png" group-title="Lokal-TV",SRF Südthüringen
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/130695/130695_264_live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/G0cImlU.png" group-title="Lokal-TV",teltOwkanal
+https://h056.video-stream-hosting.de/easycast8-live/_definst_/mp4:livestreamhd8/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ob9JJPU.png" group-title="Lokal-TV",TV38
+https://h057.video-stream-hosting.de/tv38-live/_definst_/smil:livestream.smil/playlist.m3u8?ref=
+#EXTINF:-1 tvg-id="tvingolstadt.de" tvg-logo="https://images.open-epg.com/8136.png" group-title="Lokal-TV",TV Ingolstadt
+https://stream01.welocal.stream/stream/fhd-tvingolstadt_44349/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMainfranken.de" tvg-logo="https://images.open-epg.com/8131.png" group-title="Lokal-TV",TV Mainfranken
+https://stream01.welocal.stream/stream/fhd-tvmainfranken_255661/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="TVOberfranken.de" tvg-logo="https://images.open-epg.com/8133.png" group-title="Lokal-TV",TV Oberfranken
+https://stream02.welocal.stream/stream/fhd-tvo_480355/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="TVAOstbayern.de" tvg-logo="https://images.open-epg.com/8139.png" group-title="Lokal-TV",TVA Ostbayern
+https://stream02.welocal.stream/stream/fhd-tvaktuell_385673/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="OK4.de" tvg-logo="https://images.open-epg.com/8002.png" group-title="Lokal-TV",OK4
+https://s.ok54.de/abr_ok4/live/playlist.m3u8
+#EXTINF:-1 tvg-id="OK54.de" tvg-logo="https://images.open-epg.com/18941136.png" group-title="Lokal-TV",OK54 Trier
+https://s.ok54.de/ott/webstream/tv/webstream_720p/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nx4Wc8l.png" group-title="Lokal-TV",OK Dessau
+https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:ok-dessau_high/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NPbfgQC.png" group-title="Lokal-TV",OK Flensburg
+https://live-cdn.oksh.de/play/hls/flensburgtv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/MRrETTh.png" group-title="Lokal-TV",OK Kaiserslautern
+https://s.ok54.de/abr_okkl/webstream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eToHabX.png" group-title="Lokal-TV",OK Kiel
+https://live-cdn.oksh.de/play/hls/kieltv/index.m3u8
+#EXTINF:-1 tvg-id="OKTVLudwigshafen.de" tvg-logo="https://images.open-epg.com/8004.png" group-title="Lokal-TV",OK-TV Ludwigshafen
+https://s.ok54.de/abr_rheinlokal/webstream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zftoymR.png" group-title="Lokal-TV",OK Magdeburg
+https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:ok-magdeburg_high/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QfzdESc.png" group-title="Lokal-TV",OK Merseburg-Querfurt
+https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:ok-merseburg_high/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XsmPI4N.jpg" group-title="Lokal-TV",OK Rhein-Main
+https://s.ok54.de/mok-rm/mok-rm/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/s9wo85l.png" group-title="Lokal-TV",OK Stendal
+https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:ok-stendal_high/playlist.m3u8
+#EXTINF:-1 tvg-id="DMF.de" tvg-logo="https://images.open-epg.com/7922.png" group-title="Musik",Deutsches Musik Fernsehen
+https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
+#EXTINF:-1 tvg-id="VolksmusikTV.de" tvg-logo="https://images.open-epg.com/8143.png" group-title="Musik",Volksmusik TV
+https://muc.iptv-playoutcenter.de/volksmusik/volksmusik.stream_1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BmklHs8.png" group-title="Musik",DASDING
+https://mcdn.swr.de/swr/visualradiodasding/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PxSgxRO.jpg" group-title="Musik",SWR3
+https://mcdn.swr.de/swr/visualradio/master.m3u8
+#EXTINF:-1 tvg-id="tagesschau24.de" tvg-logo="https://images.open-epg.com/x451.png" group-title="Nachrichten & Info",tagesschau24
+https://tagesschau-live.ard-mcdn.de/tagesschau/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="DW.de" tvg-logo="https://images.open-epg.com/18941029.png" group-title="Nachrichten & Info",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 tvg-id="WeltderWunderTV.de" tvg-logo="https://images.open-epg.com/x450.png" group-title="Nachrichten & Info",Welt der Wunder TV
+https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8
+#EXTINF:-1 tvg-id="DOKUSAT.de" tvg-logo="https://images.open-epg.com/x489.png" group-title="Nachrichten & Info",Dokusat
+https://dokusat.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
+#EXTINF:-1 tvg-id="BibelTV.de" tvg-logo="https://images.open-epg.com/7901.png" group-title="Nachrichten & Info",Bibel TV
+https://bibeltv01.iptv-playoutcenter.de/bibeltv01/bibeltv01.stream_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/k4tbW3W.png" group-title="Nachrichten & Info",Bibel TV Impuls
+https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="MoreThanSportsTV.de" tvg-logo="https://images.open-epg.com/7977.png" group-title="Nachrichten & Info",More Than Sports TV
+https://stream.morethansports.tv:25788/mtstvstream.m3u8
+#EXTINF:-1 tvg-id="RiC.de" tvg-logo="https://images.open-epg.com/8028.png" group-title="Nachrichten & Info",RiC
+https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8
+#MMTV-SIG:MEUCIHKZDGGondQ/q9IE6R2HJWzN817rcrU5JlUBrRV5L+y8AiEAme+6usIPdlUF++OP5SK0BaRfSGkXknuKJbdYjKhaMTY=
