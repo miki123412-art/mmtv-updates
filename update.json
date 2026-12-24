@@ -1,8 +1,8 @@
 {
- "versionCode": 164,
- "versionName": "0.95.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.95.1.apk",
- "sha256": "7d1cd529dd6deb95972fdf0b3b0e0dc9ff01660b65e42db615bee8345ca5a8e7",
- "notes": "Viele Fehler behoben, App ein Drittel kleiner, Sport ohne Hänger, Listen bleiben bei Störungen erhalten",
- "sig": "MEUCIQCuVqhYnbwTtuW2JKhYdSyFtZQDiwiuxNZoJtTJ9+pdoAIgGRxfyi4T9y6peFY96T0IZ8jieKrnVyTSDhC33yAiPlY="
+ "versionCode": 165,
+ "versionName": "0.95.2",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.95.2.apk",
+ "sha256": "db3beeda19d9f5a0371383dac2f87ed160ea239db85279aa9e6b39b0c1975100",
+ "notes": "Neuer Einrichtungs-Assistent, acht weitere Mediathek-Sender, EPG mit bis zu 3 Tagen, lange Listen schneller",
+ "sig": "MEUCIQCMya7VIaco+hbrkJbi+vrYpymxW98FrbXoMlP1JxQRTgIgMjOaZLrtFtSkKIjJJ01sq4I1bw75jMnBptDmimuSy4I="
 }
