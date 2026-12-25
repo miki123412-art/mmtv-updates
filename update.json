@@ -1,8 +1,8 @@
 {
- "versionCode": 165,
- "versionName": "0.95.2",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.95.2.apk",
- "sha256": "db3beeda19d9f5a0371383dac2f87ed160ea239db85279aa9e6b39b0c1975100",
- "notes": "Neuer Einrichtungs-Assistent, acht weitere Mediathek-Sender, EPG mit bis zu 3 Tagen, lange Listen schneller",
- "sig": "MEUCIQCMya7VIaco+hbrkJbi+vrYpymxW98FrbXoMlP1JxQRTgIgMjOaZLrtFtSkKIjJJ01sq4I1bw75jMnBptDmimuSy4I="
+ "versionCode": 167,
+ "versionName": "0.96.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.96.0.apk",
+ "sha256": "b14dea581ac909d6d919a4dcf25a440c6041afacc78afbd2270e5a9ac0cb9049",
+ "notes": "Nächste Folge startet von selbst, Bild-in-Bild am Handy, Medientasten, Fehlerberichte, schnellerer Start",
+ "sig": "MEUCIQDoaYfSgaE0GBjVUV9GDzCBUpyEeZtHLfVpHwr/sl4FpQIgEoA1S4zdNG8tCn8KEicLTEzZuX5pj8D7matKinp3gBI="
 }
