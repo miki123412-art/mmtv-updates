@@ -1,8 +1,8 @@
 {
- "versionCode": 167,
- "versionName": "0.96.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.96.0.apk",
- "sha256": "b14dea581ac909d6d919a4dcf25a440c6041afacc78afbd2270e5a9ac0cb9049",
- "notes": "Nächste Folge startet von selbst, Bild-in-Bild am Handy, Medientasten, Fehlerberichte, schnellerer Start",
- "sig": "MEUCIQDoaYfSgaE0GBjVUV9GDzCBUpyEeZtHLfVpHwr/sl4FpQIgEoA1S4zdNG8tCn8KEicLTEzZuX5pj8D7matKinp3gBI="
+ "versionCode": 168,
+ "versionName": "0.97.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.97.0.apk",
+ "sha256": "41c0cb072f394e3cd6eeed05a318f60624e77dd655acc934ef6a5a2164faf203",
+ "notes": "Kurzes Intro mit dem mmTV-Logo beim Start, überspringbar und abschaltbar",
+ "sig": "MEUCIEGH4zD5aOwT3ufMz9020/jtSonk68pmyKIl2fxJlJsVAiEA8Xv2TtDQwCINpuvhF9rk+A/2jOqnC8JI5o1b21cB6SY="
 }
