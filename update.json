@@ -1,8 +1,8 @@
 {
- "versionCode": 173,
- "versionName": "0.97.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.97.1.apk",
- "sha256": "8121a709717bb6ec72ca2c4f5bb145eb8e59842cbe11f6de6f938c4adc0d72a5",
- "notes": "Intro läuft flüssig und kommt bei jedem neuen Öffnen",
- "sig": "MEUCICSadQQQPVjM1la4yyd9DB+gCqwBUmZR+Uz3SKqVuGH0AiEAjtHht3Cpu2aRG9d07hq96YMMhxkTOG8lL8n0+DysMT4="
+ "versionCode": 177,
+ "versionName": "0.98.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.98.0.apk",
+ "sha256": "ece1a77fbb2d12e25e449bf01c7b64ab4d6e07640ecefdd7935b4355d082e391",
+ "notes": "Neuer Reiter Kinocharts: die Top 10 im Kino",
+ "sig": "MEUCICmdds+Lpwi+sY0CkgJIRj1pJtVQhr1YoYgq25b8Vo4tAiEAyihQMde19hH5gJrFY1cZitGJryquwL9o6k2oo0Feta4="
 }
