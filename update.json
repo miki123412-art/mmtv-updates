@@ -1,8 +1,8 @@
 {
- "versionCode": 177,
- "versionName": "0.98.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.98.0.apk",
- "sha256": "ece1a77fbb2d12e25e449bf01c7b64ab4d6e07640ecefdd7935b4355d082e391",
- "notes": "Neuer Reiter Kinocharts: die Top 10 im Kino",
- "sig": "MEUCICmdds+Lpwi+sY0CkgJIRj1pJtVQhr1YoYgq25b8Vo4tAiEAyihQMde19hH5gJrFY1cZitGJryquwL9o6k2oo0Feta4="
+ "versionCode": 179,
+ "versionName": "0.99.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-0.99.0.apk",
+ "sha256": "41f3b07cbcd432c9318ac776d622c3dd67d55b946296ca721ca8143b85e9a8c2",
+ "notes": "Neu: Heute im Kino, mit Suche in allen Lines. Die Kinocharts entfallen.",
+ "sig": "MEYCIQDP6TVyH5PT7uWh1X151gw4OSkY9fPTMdFpdUVRBKEOVgIhAKqGlphzlbrI09fHexm6vP2ORjM8iF2t1I8szl+KPxNK"
 }
