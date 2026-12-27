@@ -1,8 +1,8 @@
 {
- "versionCode": 181,
- "versionName": "1.0.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.0.1.apk",
- "sha256": "708638ca6c9f6cbda4bcdcbb7fab2a369f8eeee5ecf7a0198662b53f7e6addbf",
- "notes": "Neu: „Alle Lines“, jeder Sender nur einmal mit automatischem Wechsel. Falsches oder fehlendes Programm wird aus anderen Lines ersetzt.",
- "sig": "MEYCIQD4FcOis8MpaYNwDjXE+dR+5O3txyrH0Q0LGAo/B5UeTgIhAOk3fDayUfwLdvDl0JoWTgi/4o5REu5ctqs4MW6W9xq+"
+ "versionCode": 187,
+ "versionName": "1.0.2",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.0.2.apk",
+ "sha256": "9f6e55721a4759a124ac2f6c314d0c4f194cb74ad9f7f5bccd1a99b0d70eaf59",
+ "notes": "Neu: „Perfekte Liste“ mit Kategorien nach Anbietern und weniger doppelten Sendern, Rhein-Neckar zuerst. Schnellerer Wechsel bei hängenden Sendern.",
+ "sig": "MEYCIQC/ZgKrh8MZDJ1v0x49sRRxRpbt2DyohzF3KH0cQ3iALwIhAJ2O9RM8icI7cW7h8jyIDBvy3stJSGLQdvNKeC6YciyA"
 }
