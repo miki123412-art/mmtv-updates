@@ -1,8 +1,8 @@
 {
- "versionCode": 180,
- "versionName": "1.0.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.0.0.apk",
- "sha256": "0abdaa9a8aa83aa48159b020b06b2ee0e6807e1d9796a007293519b267fc6e1e",
- "notes": "Neu: Eigene Sender, Serienaufnahme und „Überrasch mich“. Fehlendes Programm wird aus deinen anderen Lines ergänzt.",
- "sig": "MEYCIQDTPCtFn/UxjLe2/laptkRfAxr9gT1Xp3rAgea/9iZVMQIhAM3om3sDEw6OONeRWhgAB/GhkpiLWfIjbpT2B2kzKX7W"
+ "versionCode": 181,
+ "versionName": "1.0.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.0.1.apk",
+ "sha256": "708638ca6c9f6cbda4bcdcbb7fab2a369f8eeee5ecf7a0198662b53f7e6addbf",
+ "notes": "Neu: „Alle Lines“, jeder Sender nur einmal mit automatischem Wechsel. Falsches oder fehlendes Programm wird aus anderen Lines ersetzt.",
+ "sig": "MEYCIQD4FcOis8MpaYNwDjXE+dR+5O3txyrH0Q0LGAo/B5UeTgIhAOk3fDayUfwLdvDl0JoWTgi/4o5REu5ctqs4MW6W9xq+"
 }
