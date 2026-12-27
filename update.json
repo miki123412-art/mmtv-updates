@@ -1,8 +1,8 @@
 {
- "versionCode": 188,
- "versionName": "1.0.3",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.0.3.apk",
- "sha256": "d44e91d54ee00f1797a3b5c7cb171c20bedf0898f7c132a506b3b1e58bcdbdc3",
- "notes": "Läuft bei einem Sender der Ton, aber das Bild steht, probiert mmTV jetzt selbst Abhilfen und merkt sich, was geholfen hat. In der „Perfekten Liste“ kommt die Line mit dem schärfsten Bild zuerst.",
- "sig": "MEUCIFEcLNDjR2uXqPkPw5BpxOXrgHf6EwUv2ckPx/x92uSwAiEAqdV92Fw4IdRpQrp3hZnFIjA/eDzLWlyYKwy6QfdnQTY="
+ "versionCode": 189,
+ "versionName": "1.0.4",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.0.4.apk",
+ "sha256": "ea6f5c8c46ba6c6f126318cb724aa2b7bd84cd78066c56943f06010a347dd2ba",
+ "notes": "Neue Einstellung unter „Wiedergabe & Performance“ für „Bild bleibt stehen, Ton läuft“: Automatisch, An oder Aus. Dort kannst du auch Gemerktes zurücksetzen.",
+ "sig": "MEYCIQDXEBbKwAz7v8MNpzvW/CGPu4+0N4U1aPb0K9z6NKdBFwIhANRJi2YY8LX8NFrGG3MltFLiE7qNXvee/lPbg6W/TVur"
 }
