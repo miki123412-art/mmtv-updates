@@ -1,8 +1,8 @@
 {
- "versionCode": 187,
- "versionName": "1.0.2",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.0.2.apk",
- "sha256": "9f6e55721a4759a124ac2f6c314d0c4f194cb74ad9f7f5bccd1a99b0d70eaf59",
- "notes": "Neu: „Perfekte Liste“ mit Kategorien nach Anbietern und weniger doppelten Sendern, Rhein-Neckar zuerst. Schnellerer Wechsel bei hängenden Sendern.",
- "sig": "MEYCIQC/ZgKrh8MZDJ1v0x49sRRxRpbt2DyohzF3KH0cQ3iALwIhAJ2O9RM8icI7cW7h8jyIDBvy3stJSGLQdvNKeC6YciyA"
+ "versionCode": 188,
+ "versionName": "1.0.3",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.0.3.apk",
+ "sha256": "d44e91d54ee00f1797a3b5c7cb171c20bedf0898f7c132a506b3b1e58bcdbdc3",
+ "notes": "Läuft bei einem Sender der Ton, aber das Bild steht, probiert mmTV jetzt selbst Abhilfen und merkt sich, was geholfen hat. In der „Perfekten Liste“ kommt die Line mit dem schärfsten Bild zuerst.",
+ "sig": "MEUCIFEcLNDjR2uXqPkPw5BpxOXrgHf6EwUv2ckPx/x92uSwAiEAqdV92Fw4IdRpQrp3hZnFIjA/eDzLWlyYKwy6QfdnQTY="
 }
