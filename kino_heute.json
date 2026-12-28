@@ -1,10 +1,11 @@
 {
- "version": 202612260,
- "fetched": "26.12.2026",
+ "version": 202612280,
+ "fetched": "28.12.2026",
  "films": [
   {
    "title": "Avengers: Doomsday",
-   "d3": true
+   "d3": true,
+   "year": 2026
   },
   {
    "title": "Jumanji: Open World",
@@ -13,16 +14,20 @@
   },
   {
    "title": "Dune: Part Three",
-   "d3": false
+   "d3": false,
+   "year": 2026
   },
   {
    "title": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes und Amir!",
    "d3": false
   },
   {
-   "title": "Ebenezer - Eine Weihnachtsgeschichte",
-   "d3": false,
-   "year": 2026
+   "title": "Die Tribute von Panem - Sunrise on the Reaping",
+   "d3": false
+  },
+  {
+   "title": "Late Night Sneak Montag",
+   "d3": false
   },
   {
    "title": "Angry Birds 3 - Der Film",
@@ -37,7 +42,12 @@
    "title": "Asterix und das Königreich Nubien",
    "d3": false,
    "year": 2026
+  },
+  {
+   "title": "Der Kater mit Hut",
+   "d3": false,
+   "year": 2026
   }
  ]
 }
-#MMTV-SIG:MEUCIQDFm7cu1nELg2wj3KxRWKQ7sdoINKBo1aRmvZwfHxcASAIgIeeRxaE4Hg4xM+rrPOdDpn350C5ciB75S7HaardZuBk=
+#MMTV-SIG:MEUCIQDKz8NtZ2FL9rckFn/d9ry3HksVGeyt9Di8JRMW7XmW4AIgIDC16+jbdFf9Qxg9ZgvmzxLb2rUk4m0X89EvFQ7wmTk=
