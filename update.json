@@ -1,8 +1,8 @@
 {
- "versionCode": 190,
- "versionName": "1.0.5",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.0.5.apk",
- "sha256": "bae02cec28ebac8a38bfa1252ff49539abd66a5ec88319f63548d1e27f880fc1",
- "notes": "Filme in der „Perfekten Liste“: Jeder Film nur einmal, Deutsch zuerst, bei Ausfall geht es über die nächste Line weiter. Das erste Zusammenstellen dauert einige Minuten.",
- "sig": "MEUCIQCwhsTMjND3JpMBP8P6vqoPIbkfcH9bToks6h6BDNoa8AIgZho8CrI+943RZkhdazFiDgA2L24dUU5WYH8ZFanNQao="
+ "versionCode": 191,
+ "versionName": "1.1.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.1.0.apk",
+ "sha256": "e92e1e104f581c153f40f9883f6a3e133399e39ddd035b230128bd070525bc5f",
+ "notes": "Neues Aussehen mit drei Designs, ausklappende Leiste, Senderliste und Programm im Vollbild, schnelleres Umschalten, Serien in der „Perfekten Liste“ nur noch einmal. Lines-Abgleich ohne Datenverlust.",
+ "sig": "MEUCIAkF+zw78pxV1Qg1RPztUSViMThLJPcObrK1X0findGcAiEA/fPiOLlMQqbuH9nzqQss4mqLGPpVR5oHUriGYiqXbd8="
 }
