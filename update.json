@@ -1,8 +1,8 @@
 {
- "versionCode": 191,
- "versionName": "1.1.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.1.0.apk",
- "sha256": "e92e1e104f581c153f40f9883f6a3e133399e39ddd035b230128bd070525bc5f",
- "notes": "Neues Aussehen mit drei Designs, ausklappende Leiste, Senderliste und Programm im Vollbild, schnelleres Umschalten, Serien in der „Perfekten Liste“ nur noch einmal. Lines-Abgleich ohne Datenverlust.",
- "sig": "MEUCIAkF+zw78pxV1Qg1RPztUSViMThLJPcObrK1X0findGcAiEA/fPiOLlMQqbuH9nzqQss4mqLGPpVR5oHUriGYiqXbd8="
+ "versionCode": 192,
+ "versionName": "1.2.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.2.0.apk",
+ "sha256": "0089ed36f04641da2c980557a3b37112398b1c5a604e263835a29966c4109434",
+ "notes": "Neue Startseite, mehr Auswahl bei „Überrasch mich“, mehrere Lines auf einmal senden, Designs in Silber und Gold, Menüpunkte ausblendbar, Einstellungen neu geordnet.",
+ "sig": "MEQCIFA0VOm918kfeUaNOMIKLpMNdaVaZsI1TD2GxrxMo9GAAiA+9lBJzgDRD0LibiF7zFW7z4nuwqeneurGBURJRnfTTw=="
 }
