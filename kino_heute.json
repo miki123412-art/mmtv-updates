@@ -1,11 +1,11 @@
 {
- "version": 202612280,
- "fetched": "28.12.2026",
+ "version": 202701010,
+ "fetched": "01.01.2027",
  "films": [
   {
-   "title": "Avengers: Doomsday",
-   "d3": true,
-   "year": 2026
+   "title": "Das Neinhorn",
+   "d3": false,
+   "year": 2027
   },
   {
    "title": "Jumanji: Open World",
@@ -18,19 +18,16 @@
    "year": 2026
   },
   {
-   "title": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes und Amir!",
-   "d3": false
+   "title": "Avengers: Doomsday",
+   "d3": true,
+   "year": 2026
   },
   {
    "title": "Die Tribute von Panem - Sunrise on the Reaping",
    "d3": false
   },
   {
-   "title": "Late Night Sneak Montag",
-   "d3": false
-  },
-  {
-   "title": "Angry Birds 3 - Der Film",
+   "title": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes und Amir!",
    "d3": false
   },
   {
@@ -44,10 +41,10 @@
    "year": 2026
   },
   {
-   "title": "Der Kater mit Hut",
+   "title": "Angry Birds 3 - Der Film",
    "d3": false,
    "year": 2026
   }
  ]
 }
-#MMTV-SIG:MEUCIQDKz8NtZ2FL9rckFn/d9ry3HksVGeyt9Di8JRMW7XmW4AIgIDC16+jbdFf9Qxg9ZgvmzxLb2rUk4m0X89EvFQ7wmTk=
+#MMTV-SIG:MEQCIAcTRUDfZLEYHqw/UwuP9xYwODSfuBQIRJ8VSsgQ62CLAiAyQakTl8GCkd0FM2vBpBfltQF1vS8sMFrppY5J0DcWnQ==
