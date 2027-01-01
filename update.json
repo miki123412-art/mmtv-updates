@@ -1,8 +1,8 @@
 {
- "versionCode": 192,
- "versionName": "1.2.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.2.0.apk",
- "sha256": "0089ed36f04641da2c980557a3b37112398b1c5a604e263835a29966c4109434",
- "notes": "Neue Startseite, mehr Auswahl bei „Überrasch mich“, mehrere Lines auf einmal senden, Designs in Silber und Gold, Menüpunkte ausblendbar, Einstellungen neu geordnet.",
- "sig": "MEQCIFA0VOm918kfeUaNOMIKLpMNdaVaZsI1TD2GxrxMo9GAAiA+9lBJzgDRD0LibiF7zFW7z4nuwqeneurGBURJRnfTTw=="
+ "versionCode": 193,
+ "versionName": "1.3.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.3.0.apk",
+ "sha256": "8af2720f5951e5a719675e116b1adab8d4c0302e35ffb47062c4adc85ce2921e",
+ "notes": "Favoritenlisten auf der Startseite mit Auswahl, gemeinsame Filmdatenbank, schnellerer EPG-Abgleich, weniger Speicherbedarf, eigene Ordnung je Line, Sky-Reihenfolge, freie Suche mit KI (normal aus).",
+ "sig": "MEYCIQDUUEteSf2OKm8vuWYo1S6ALB/xMm7mVjVEyzIQ/HukywIhAN7DyTOPg8+l2aosdb34LVc0FaR8ekQb/L+aqr1yejAX"
 }
