@@ -1,8 +1,8 @@
 {
- "versionCode": 193,
- "versionName": "1.3.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.3.0.apk",
- "sha256": "8af2720f5951e5a719675e116b1adab8d4c0302e35ffb47062c4adc85ce2921e",
- "notes": "Favoritenlisten auf der Startseite mit Auswahl, gemeinsame Filmdatenbank, schnellerer EPG-Abgleich, weniger Speicherbedarf, eigene Ordnung je Line, Sky-Reihenfolge, freie Suche mit KI (normal aus).",
- "sig": "MEYCIQDUUEteSf2OKm8vuWYo1S6ALB/xMm7mVjVEyzIQ/HukywIhAN7DyTOPg8+l2aosdb34LVc0FaR8ekQb/L+aqr1yejAX"
+ "versionCode": 194,
+ "versionName": "1.4.0",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.4.0.apk",
+ "sha256": "238e32904c70c0885a786cd99ad3921174a92e721a164c2ed514d4d88a3312c0",
+ "notes": "Neu: „mmTV Highlights“ mit TV-Tipps und den Spielen von heute und morgen, auf Wunsch mit KI (Zugangscode nötig). Das Fernsehprogramm lädt nach dem Update einmal neu, das kann einige Minuten dauern.",
+ "sig": "MEUCIDnhwM+5WKMjsCWXC2hloPrMSb7VRDsAP+uhBYYwxzxNAiEAuNaEyEXrxHB8hxL//XfNXeDlyyPRBA4OkE/CPE1h3qY="
 }
