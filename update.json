@@ -1,8 +1,8 @@
 {
- "versionCode": 197,
- "versionName": "1.5.2",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.5.2.apk",
- "sha256": "d5f3edb29d94a268ee95fe11acdabb77d04a492a4b3c59135ea489efabc773cb",
- "notes": "Das Speichern der großen Film- und Serienliste geht nach dem Beenden dort weiter, statt von vorn zu beginnen, und ruht, solange du Tasten drückst. mmTV friert beim Öffnen der Startseite nicht mehr ein, wenn die Filmliste sehr groß ist.",
- "sig": "MEUCIAXlF3MSVC/ccYlrog0diyfKY6YK3xWa2oj6imjRxhXIAiEA8WTfUHBA53QNCRTtktKN/PuSsAITX6rwMvWG4hWlFyE="
+ "versionCode": 198,
+ "versionName": "1.5.3",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.5.3.apk",
+ "sha256": "d5cb9564efedcec3972fba9c3d6f5edd5029c074bdaa07155f4b49e097769b54",
+ "notes": "Live-Sender in den Favoriten lassen sich verschieben und sortieren, auch auf der Startseite: lange auf einen Sender drücken. „Rückgängig“ setzt entfernte Einträge wieder an ihren alten Platz.",
+ "sig": "MEYCIQDf03bsXyNNXwShv79OfyV91YXPk80MlqU2BsxpBXQyggIhAPKD6jqQ7CxtiLR66En+KzD2E2y1UQ1rdRuRmXzPzvqA"
 }
