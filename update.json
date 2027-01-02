@@ -1,8 +1,8 @@
 {
- "versionCode": 196,
- "versionName": "1.5.1",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.5.1.apk",
- "sha256": "0a92bbc8552c30704b941c2f71549b0464e086b15353a19d3055cd99470a7e86",
- "notes": "Die Einstellungen am Fernseher ruckeln weniger, und nach dem Start bremst mmTV weniger. Schickt ein Live-Sender kurz kein lesbares Bild, verbindet mmTV von selbst neu.",
- "sig": "MEUCIHDplcLrQ41S9PXuDo0zO7p1Eu5iPga+vNKSYsSg1LwRAiEA31S53qCg/any07JjpIH+I5gOp9N2IHk1iqo7Kltho5w="
+ "versionCode": 197,
+ "versionName": "1.5.2",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.5.2.apk",
+ "sha256": "d5f3edb29d94a268ee95fe11acdabb77d04a492a4b3c59135ea489efabc773cb",
+ "notes": "Das Speichern der großen Film- und Serienliste geht nach dem Beenden dort weiter, statt von vorn zu beginnen, und ruht, solange du Tasten drückst. mmTV friert beim Öffnen der Startseite nicht mehr ein, wenn die Filmliste sehr groß ist.",
+ "sig": "MEUCIAXlF3MSVC/ccYlrog0diyfKY6YK3xWa2oj6imjRxhXIAiEA8WTfUHBA53QNCRTtktKN/PuSsAITX6rwMvWG4hWlFyE="
 }
