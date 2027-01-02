@@ -1,8 +1,8 @@
 {
- "versionCode": 195,
- "versionName": "1.5.0",
- "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.5.0.apk",
- "sha256": "76fd8d733b18b321e9e7441d0d8fa9b627aeec3690e6664d8f3b974cea9e2ad3",
- "notes": "Neu: Die Einrichtung gibt es jetzt als „Einfach“ und „Experte“. Bei „Einfach“ holst du nur deinen Zugang per Code vom anderen Gerät, den Rest stellt mmTV ein.",
- "sig": "MEQCIFhg43SsrZpIkL73bbi57NscxTPWtzsUjfd1hFLmxyW5AiAlDqlf/SBc0l1RNtYsM9mrJ2k8GD5MT0CgaweTNTqIig=="
+ "versionCode": 196,
+ "versionName": "1.5.1",
+ "apk": "https://raw.githubusercontent.com/miki123412-art/mmtv-updates/main/apk/mmTV-1.5.1.apk",
+ "sha256": "0a92bbc8552c30704b941c2f71549b0464e086b15353a19d3055cd99470a7e86",
+ "notes": "Die Einstellungen am Fernseher ruckeln weniger, und nach dem Start bremst mmTV weniger. Schickt ein Live-Sender kurz kein lesbares Bild, verbindet mmTV von selbst neu.",
+ "sig": "MEUCIHDplcLrQ41S9PXuDo0zO7p1Eu5iPga+vNKSYsSg1LwRAiEA31S53qCg/any07JjpIH+I5gOp9N2IHk1iqo7Kltho5w="
 }
